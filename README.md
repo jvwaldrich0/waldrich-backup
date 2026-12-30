@@ -121,7 +121,7 @@ systemctl --user list-timers waldrich-backup    # when it looks next
 journalctl --user -u waldrich-backup            # what the service said
 ```
 
-While it works, [Dynamic Island](https://github.com/jvwaldrich0/dynamic-island) shows it on the pill, and an addon has the date of the last backup. It isn't needed.
+While it works, [Waldrich Island](https://github.com/jvwaldrich0/waldrich-island) shows it on the pill, and an addon has the date of the last backup. It isn't needed.
 
 ## Keyboard
 
