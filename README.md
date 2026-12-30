@@ -2,7 +2,7 @@
 
 <img src="data/icon.svg" alt="" width="96">
 
-# Vitro Backup
+# Waldrich Backup
 
 **Encrypted backups that make themselves, and an easy way to get every file back. For KDE Plasma 6, in dark and light glass.**
 
@@ -49,7 +49,7 @@ The full path that it goes into is shown before anything is written, and so is t
 
 Files come back with their content, permissions, times, links, holes, extended attributes and access lists. If a part of a backup is damaged, you get all that can still be read. Files that aren't whole say so in their name, and never replace a good one.
 
-**On a new computer** install restic and Vitro Backup, choose *Restore from backups that exist*, then the place and the password from the recovery sheet.
+**On a new computer** install restic and Waldrich Backup, choose *Restore from backups that exist*, then the place and the password from the recovery sheet.
 
 **Try it once with one file.** Only that shows that a backup is good, and the app reminds you until you did.
 
@@ -71,12 +71,12 @@ If the weekly check finds damage, *Repair* stores again what is still on your co
 ## Without this app
 
 ```sh
-restic -r "/run/media/ana/Backup disk/vitro-backup" snapshots
-restic -r "/run/media/ana/Backup disk/vitro-backup" ls latest
-restic -r "/run/media/ana/Backup disk/vitro-backup" restore latest --target ~/restored
+restic -r "/run/media/ana/Backup disk/waldrich-backup" snapshots
+restic -r "/run/media/ana/Backup disk/waldrich-backup" ls latest
+restic -r "/run/media/ana/Backup disk/waldrich-backup" restore latest --target ~/restored
 ```
 
-restic asks for the password of the recovery sheet. For another computer it is `-r sftp://ana@nas:22//backups/vitro-backup`, with two slashes before the path. When the disk was empty, the backups are at its top, without the folder `vitro-backup`. The recovery sheet has these lines with your own place.
+restic asks for the password of the recovery sheet. For another computer it is `-r sftp://ana@nas:22//backups/waldrich-backup`, with two slashes before the path. When the disk was empty, the backups are at its top, without the folder `waldrich-backup`. The recovery sheet has these lines with your own place.
 
 ## Why restic
 
@@ -88,7 +88,7 @@ The password goes to restic through a pipe, never as an argument, in its environ
 
 584 MB in 6,004 files, in memory, on the same computer:
 
-| | Vitro Backup | restic alone |
+| | Waldrich Backup | restic alone |
 |---|---|---|
 | The first backup | 7.5 s | 1.4 s |
 | Nothing new | 4.1 s | 0.7 s |
@@ -107,21 +107,21 @@ You need Qt 6.9 or later, KWindowSystem 6, libsecret, restic, CMake and a C++20 
 
 ```sh
 sudo pacman -S --needed base-devel git cmake qt6-declarative qt6-svg qt6-tools kwindowsystem libsecret restic
-git clone https://github.com/jvwaldrich0/vitro-backup
-cd vitro-backup
+git clone https://github.com/jvwaldrich0/waldrich-backup
+cd waldrich-backup
 ./install.sh
 ```
 
 It installs for your user only, in `~/.local`. Nothing is copied before you say what and where. `./install.sh --remove` takes it out and leaves the backups, the settings and the password in the wallet.
 
 ```sh
-vitro-backup                                 # the window
-vitro-backup --restore                       # to get something back
-systemctl --user list-timers vitro-backup    # when it looks next
-journalctl --user -u vitro-backup            # what the service said
+waldrich-backup                                 # the window
+waldrich-backup --restore                       # to get something back
+systemctl --user list-timers waldrich-backup    # when it looks next
+journalctl --user -u waldrich-backup            # what the service said
 ```
 
-While it works, [Dynamic Island](https://github.com/jvwaldrich0/dynamic-island) shows it on the pill, and an addon has the date of the last backup. It isn't needed.
+While it works, [Waldrich Island](https://github.com/jvwaldrich0/waldrich-island) shows it on the pill, and an addon has the date of the last backup. It isn't needed.
 
 ## Keyboard
 

@@ -23,7 +23,7 @@ static bool there() { return QDBusConnection::sessionBus().interface()->isServic
 class Fake : public QObject // the service
 {
     Q_OBJECT
-    Q_CLASSINFO("D-Bus Interface", "io.github.jvwaldrich0.VitroBackup")
+    Q_CLASSINFO("D-Bus Interface", "lu.waldrich.Backup")
 
 public:
     QStringList asked;
@@ -79,7 +79,7 @@ struct Glass { // the window, and somebody in front of it
     explicit Glass(bool ready = true)
     {
         engine->setInitialProperties({{u"desk"_s, QVariant::fromValue(desk.get())}});
-        engine->loadFromModule("VitroBackup", "Main");
+        engine->loadFromModule("WaldrichBackup", "Main");
         window = qobject_cast<QQuickWindow *>(engine->rootObjects().value(0));
         if (!window || !QTest::qWaitForWindowExposed(window))
             qFatal("no window");
@@ -242,7 +242,7 @@ void tst_window::firstBackupAndBack()
     QVERIFY(g.click(u"Make the first backup"_s));
     QVERIFY(g.says(u"Your files are safe"_s, 30'000));
     QVERIFY(g.says(u"Nothing was ever restored"_s));
-    QVERIFY(QFile::exists(QFile::decodeName(w.at("disk/vitro-backup/config"))) || QFile::exists(QFile::decodeName(w.at("disk/config"))));
+    QVERIFY(QFile::exists(QFile::decodeName(w.at("disk/waldrich-backup/config"))) || QFile::exists(QFile::decodeName(w.at("disk/config"))));
 
     // one is deleted, and comes back
     QCOMPARE(::unlink(w.at("home/Documents/letter.txt").constData()), 0);

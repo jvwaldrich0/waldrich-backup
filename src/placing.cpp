@@ -90,7 +90,7 @@ QString Placing::pending() { return Engine::notes().section(u'/', 0, -2) + u"/re
 
 Placing::Placing(const QByteArray &parent, Way way, const QDateTime &from)
     : m_parent(parent)
-    , m_stage(".vitro-backup-" + QByteArray::number(QRandomGenerator::system()->generate64(), 36))
+    , m_stage(".waldrich-backup-" + QByteArray::number(QRandomGenerator::system()->generate64(), 36))
     , m_folder(open(parent.constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC))
     , m_way(way)
     , m_from(from)
@@ -268,7 +268,7 @@ QStringList Placing::tidy()
     const Held::Fd folder(open(parent.constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC));
     if (folder < 0) // its disk isn't here: another time
         return said;
-    if (stage.startsWith(".vitro-backup-") && !stage.contains('/')) {
+    if (stage.startsWith(".waldrich-backup-") && !stage.contains('/')) {
         const Held::Fd outer(into(folder, stage.constData())), inner(outer >= 0 ? into(outer, Inner) : -1);
         const auto rescue = [&](int from, const QByteArray &old, const QByteArray &wanted) {
             QByteArray to = wanted;

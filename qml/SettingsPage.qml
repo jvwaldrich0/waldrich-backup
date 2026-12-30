@@ -65,5 +65,5 @@ Page {
         Words { text: qsTr("The plan and the password in the wallet are deleted. The backups that exist stay where they are, and the recovery sheet opens them.") }
         PillButton { enabled: !page.desk.state.job?.kind; danger: true; glyph: "stop-circle"; text: qsTr("Stop making backups…"); onClicked: page.app.ask(qsTr("Stop making backups?"), qsTr("Do you have the recovery sheet? After this it is the only place with the password."), [{ name: qsTr("Stop making backups"), note: qsTr("The ones that exist stay"), glyph: "stop-circle", danger: true, act: () => { page.desk.tell("Leave"); page.app.go("welcome"); } }], "warning") }
     }
-    Words { horizontalAlignment: Text.AlignHCenter; text: "Vitro Backup " + Qt.application.version }
+    Words { horizontalAlignment: Text.AlignHCenter; text: "Backup " + Qt.application.version }
 }

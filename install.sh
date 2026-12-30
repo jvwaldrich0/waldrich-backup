@@ -5,7 +5,7 @@
 # usage: install.sh [--remove]
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd); build=$here/build
-prefix=$HOME/.local; data=${XDG_DATA_HOME:-$prefix/share}; id=io.github.jvwaldrich0.VitroBackup
+prefix=$HOME/.local; data=${XDG_DATA_HOME:-$prefix/share}; id=lu.waldrich.Backup
 desktop=$data/applications/$id.desktop; icon=$data/icons/hicolor/scalable/apps/$id.svg
 bus=$data/dbus-1/services; units=$data/systemd/user
 
@@ -16,11 +16,11 @@ refresh() { # the menu and the icons, where these tools exist
 
 case ${1:-} in
 --remove)
-    systemctl --user disable --now vitro-backup.timer vitro-backup.service 2> /dev/null || true
-    rm -f "$prefix/bin/vitro-backup" "$prefix/bin/vitro-backupd" "$desktop" "$icon" "$bus/$id.service" "$bus/$id.Window.service" "$units"/vitro-backup{.service,.timer,-tick.service}
+    systemctl --user disable --now waldrich-backup.timer waldrich-backup.service 2> /dev/null || true
+    rm -f "$prefix/bin/waldrich-backup" "$prefix/bin/waldrich-backupd" "$desktop" "$icon" "$bus/$id.service" "$bus/$id.Window.service" "$units"/waldrich-backup{.service,.timer,-tick.service}
     systemctl --user daemon-reload 2> /dev/null || true
     refresh
-    echo "Removed. No more backups are made. The ones that exist, the settings in ${XDG_CONFIG_HOME:-$HOME/.config}/vitro-backup and the password in the wallet stay."
+    echo "Removed. No more backups are made. The ones that exist, the settings in ${XDG_CONFIG_HOME:-$HOME/.config}/waldrich-backup and the password in the wallet stay."
     exit ;;
 "") ;;
 *)
@@ -29,16 +29,16 @@ case ${1:-} in
 esac
 
 cmake -S "$here" -B "$build" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$prefix" > /dev/null
-cmake --build "$build" -j"${JOBS:-$(nproc)}" --target vitro-backup vitro-backupd > /dev/null
+cmake --build "$build" -j"${JOBS:-$(nproc)}" --target waldrich-backup waldrich-backupd > /dev/null
 # install replaces the file instead of writing into it, so an open window goes on
-install -Dm755 -t "$prefix/bin" "$build/vitro-backup" "$build/vitro-backupd"
+install -Dm755 -t "$prefix/bin" "$build/waldrich-backup" "$build/waldrich-backupd"
 install -Dm644 "$build/$id.desktop" "$desktop"
 install -Dm644 -t "$bus" "$build/$id.service" "$build/$id.Window.service"
-install -Dm644 -t "$units" "$build/vitro-backup.service" "$build/vitro-backup-tick.service" "$here/data/vitro-backup.timer"
+install -Dm644 -t "$units" "$build/waldrich-backup.service" "$build/waldrich-backup-tick.service" "$here/data/waldrich-backup.timer"
 install -Dm644 "$here/data/icon.svg" "$icon"
 refresh
 if systemctl --user daemon-reload 2> /dev/null; then
-    systemctl --user try-restart vitro-backup.service || true # a backup that was running goes on with the next one
+    systemctl --user try-restart waldrich-backup.service || true # a backup that was running goes on with the next one
 fi
-echo "Installed. It is in the applications menu as Vitro Backup. Nothing is copied before you say there what and where."
+echo "Installed. It is in the applications menu as Backup. Nothing is copied before you say there what and where."
 if ! command -v restic > /dev/null; then echo "It needs restic, which encrypts and stores the backups: sudo pacman -S restic"; fi

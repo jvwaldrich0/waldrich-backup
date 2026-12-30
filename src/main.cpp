@@ -19,7 +19,7 @@ using namespace Qt::StringLiterals;
 class Door : public QObject
 {
     Q_OBJECT
-    Q_CLASSINFO("D-Bus Interface", "io.github.jvwaldrich0.VitroBackup.Window")
+    Q_CLASSINFO("D-Bus Interface", "lu.waldrich.Backup.Window")
 
 public:
     using QObject::QObject;
@@ -34,23 +34,23 @@ Q_SIGNALS:
 int main(int argc, char *argv[])
 {
     if (geteuid() == 0) {
-        fputs("Vitro Backup doesn't run as root. It keeps the files of the person who starts it.\n", stderr);
+        fputs("Waldrich Backup doesn't run as root. It keeps the files of the person who starts it.\n", stderr);
         return 1;
     }
     const rlimit core{1, 1}; // a password can be in the memory: a crash writes nothing of it
     setrlimit(RLIMIT_CORE, &core);
     QApplication app(argc, argv); // the file dialog of KDE is only for programs with widgets
-    app.setOrganizationName(u"vitro-backup"_s);
-    app.setApplicationName(u"vitro-backup"_s);
+    app.setOrganizationName(u"waldrich-backup"_s);
+    app.setApplicationName(u"waldrich-backup"_s);
     app.setApplicationVersion(QStringLiteral(APP_VERSION));
     app.setDesktopFileName(QStringLiteral(APP_ID));
-    app.setApplicationDisplayName(u"Vitro Backup"_s);
+    app.setApplicationDisplayName(u"Backup"_s);
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral(APP_ID), QIcon(u":/icon.svg"_s)));
 
     QTranslator plurals, translator;
-    if (plurals.load(u":/i18n/vitro-backup_en.qm"_s)) // "1 file", "2 files"
+    if (plurals.load(u":/i18n/waldrich-backup_en.qm"_s)) // "1 file", "2 files"
         app.installTranslator(&plurals);
-    if (translator.load(QLocale(), u"vitro-backup"_s, u"_"_s, u":/i18n"_s))
+    if (translator.load(QLocale(), u"waldrich-backup"_s, u"_"_s, u":/i18n"_s))
         app.installTranslator(&translator);
 
     QCommandLineParser parser;
@@ -73,7 +73,7 @@ int main(int argc, char *argv[])
     QQmlApplicationEngine engine;
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, [] { QCoreApplication::exit(1); }, Qt::QueuedConnection);
     engine.setInitialProperties({{u"desk"_s, QVariant::fromValue(&desk)}});
-    engine.loadFromModule("VitroBackup", "Main");
+    engine.loadFromModule("WaldrichBackup", "Main");
     if (engine.rootObjects().isEmpty())
         return 1;
     const auto come = [&](const QString &page) { QMetaObject::invokeMethod(engine.rootObjects().constFirst(), "come", QVariant(page)); };

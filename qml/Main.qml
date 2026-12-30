@@ -17,7 +17,7 @@ Window {
 
     flags: Qt.Window | Qt.FramelessWindowHint
     color: "transparent"
-    title: (pages[page] ?? "") + " — Vitro Backup"
+    title: (pages[page] ?? "") + " — Backup"
     width: 980
     height: 720
     minimumWidth: 340

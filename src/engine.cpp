@@ -132,7 +132,7 @@ QString Engine::version()
 QString Engine::cache()
 {
     static const QString path = [] {
-        const QString path = QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + u"/vitro-backup"_s;
+        const QString path = QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + u"/waldrich-backup"_s;
         QDir().mkpath(path + u"/tmp"_s);
         QFile::setPermissions(path, QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
         return path;
@@ -143,7 +143,7 @@ QString Engine::cache()
 QString Engine::notes()
 {
     static const QString path = [] {
-        const QString path = QStandardPaths::writableLocation(QStandardPaths::GenericStateLocation) + u"/vitro-backup"_s;
+        const QString path = QStandardPaths::writableLocation(QStandardPaths::GenericStateLocation) + u"/waldrich-backup"_s;
         QDir().mkpath(path);
         QFile::setPermissions(path, QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
         return path + u"/started"_s;

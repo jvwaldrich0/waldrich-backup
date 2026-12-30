@@ -1,5 +1,5 @@
 [Unit]
-Description=Vitro Backup: asks whether it is time for a backup
+Description=Waldrich Backup: asks whether it is time for a backup
 
 [Service]
 Type=oneshot

@@ -117,8 +117,8 @@ void tst_hostile::walled() // even a restic that wanted to couldn't write anywhe
         return Engine::run(reach.place, w.password, {.words = {"restore", "--no-lock", id.toLatin1() + ':' + w.at("home"), "--target", to}, .only = only});
     };
     QVERIFY(!restore(w.at("not here/x")).ok());
-    QVERIFY(!restore("/dev/shm/vitro-backup-test").ok());
-    QVERIFY(!QFile::exists("/dev/shm/vitro-backup-test"));
+    QVERIFY(!restore("/dev/shm/waldrich-backup-test").ok());
+    QVERIFY(!QFile::exists("/dev/shm/waldrich-backup-test"));
     QVERIFY(QDir(QFile::decodeName(w.at("not here"))).isEmpty());
     QVERIFY(restore(QByteArray(Engine::Only) + "in").ok());
     QCOMPARE(w.read(w.at("only/in/a")), QByteArray("1"));
@@ -141,7 +141,7 @@ void tst_hostile::deep() // folders in folders, more than a path or a stack hold
     GOOD(w.restore(id, {"/plain"}, "folder", w.at("into")));
     QCOMPARE(w.read(w.at("into/plain")), QByteArray("x"));
     for (const QString &name : QDir(QFile::decodeName(w.at("into"))).entryList(QDir::AllEntries | QDir::Hidden | QDir::NoDotAndDotDot))
-        QVERIFY2(!name.startsWith(".vitro-backup-"), qPrintable(name)); // and what it left can be taken away
+        QVERIFY2(!name.startsWith(".waldrich-backup-"), qPrintable(name)); // and what it left can be taken away
 }
 
 void tst_hostile::lies() // sizes, times and types that aren't true

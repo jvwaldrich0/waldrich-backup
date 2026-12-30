@@ -50,7 +50,7 @@ void Sheet::paint(QPagedPaintDevice &device) const
     };
     const auto head = [&](const QString &words) { y += 7 * mm; text(words, 9, true, false, QColor(0x60, 0x60, 0x60)); y += 1.5 * mm; };
     text(tr("Recovery sheet"), 24, true);
-    text(tr("Vitro Backup, %1").arg(computer), 11, false, false, QColor(0x60, 0x60, 0x60));
+    text(tr("Waldrich Backup, %1").arg(computer), 11, false, false, QColor(0x60, 0x60, 0x60));
     y += 5 * mm;
     text(tr("Without the password on this page nobody can open the backups, not even with this program or the original computer. Keep the page away from the computer and from the disk with the backups."), 11);
 
@@ -69,9 +69,9 @@ void Sheet::paint(QPagedPaintDevice &device) const
     if (target.kind == Target::Disk)
         text(tr("Disk %1").arg(target.source), 9, false, true, QColor(0x60, 0x60, 0x60));
 
-    head(tr("ON ANOTHER COMPUTER, WITH VITRO BACKUP"));
-    text(tr("Install restic and Vitro Backup. Choose “Restore from backups that exist”, then the place above, and type the password. It is on github.com/jvwaldrich0/vitro-backup."), 11);
-    head(tr("WITHOUT VITRO BACKUP"));
+    head(tr("ON ANOTHER COMPUTER, WITH WALDRICH BACKUP"));
+    text(tr("Install restic and Waldrich Backup. Choose “Restore from backups that exist”, then the place above, and type the password. It is on github.com/jvwaldrich0/waldrich-backup."), 11);
+    head(tr("WITHOUT WALDRICH BACKUP"));
     text(tr("The backups are an ordinary repository of restic (restic.net). It asks for the password:"), 11);
     y += 2 * mm;
     for (const QString &one : commands())
@@ -88,7 +88,7 @@ QString Sheet::write(const QString &path) const
         buffer.open(QIODevice::WriteOnly);
         QPdfWriter writer(&buffer);
         writer.setTitle(tr("Recovery sheet"));
-        writer.setCreator(u"Vitro Backup"_s);
+        writer.setCreator(u"Backup"_s);
         writer.setPageSize(QPageSize(QPageSize::A4));
         writer.setPageMargins(QMarginsF(20, 20, 20, 20), QPageLayout::Millimeter);
         paint(writer);

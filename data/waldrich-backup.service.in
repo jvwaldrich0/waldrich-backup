@@ -1,10 +1,10 @@
 [Unit]
-Description=Vitro Backup: makes the backups and restores them
+Description=Waldrich Backup: makes the backups and restores them
 
 [Service]
 Type=dbus
 BusName=@APP_ID@
-ExecStart=@CMAKE_INSTALL_FULL_BINDIR@/vitro-backupd
+ExecStart=@CMAKE_INSTALL_FULL_BINDIR@/waldrich-backupd
 # without a plan it ends by itself, and D-Bus starts it when it is needed
 Restart=on-failure
 RestartSec=5
