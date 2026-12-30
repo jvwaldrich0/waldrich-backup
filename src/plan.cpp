@@ -95,7 +95,7 @@ QList<Snapshot> Snapshot::read(const QByteArray &json)
 
 QJsonObject Snapshot::json() const
 {
-    return {{"id"_L1, id}, {"host"_L1, host}, {"paths"_L1, packed(paths)}, {"time"_L1, time}, {"files"_L1, files}, {"bytes"_L1, bytes}, {"added"_L1, added}, {"complete"_L1, complete() && !tags.contains(u"repaired"_s)}, {"ours"_L1, tags.contains(u"vitro-backup"_s)}};
+    return {{"id"_L1, id}, {"host"_L1, host}, {"paths"_L1, packed(paths)}, {"time"_L1, time}, {"files"_L1, files}, {"bytes"_L1, bytes}, {"added"_L1, added}, {"complete"_L1, complete() && !tags.contains(u"repaired"_s)}, {"ours"_L1, tags.contains(u"waldrich-backup"_s)}};
 }
 
 qint64 Policy::next(int hours, const Past &past, qint64 now)

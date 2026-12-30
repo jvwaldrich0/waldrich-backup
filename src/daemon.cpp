@@ -15,7 +15,7 @@ using namespace Qt::StringLiterals;
 int main(int argc, char *argv[])
 {
     if (geteuid() == 0) {
-        fputs("vitro-backupd doesn't run as root.\n", stderr);
+        fputs("waldrich-backupd doesn't run as root.\n", stderr);
         return 1;
     }
     const rlimit core{1, 1}; // the password is in the memory: a crash writes nothing of it, and restic inherits this
@@ -27,15 +27,15 @@ int main(int argc, char *argv[])
     }
     umask(0077);
     QCoreApplication app(argc, argv);
-    app.setApplicationName(u"vitro-backupd"_s);
+    app.setApplicationName(u"waldrich-backupd"_s);
     app.setApplicationVersion(QStringLiteral(APP_VERSION));
     QTranslator plurals, translator;
-    if (plurals.load(u":/i18n/vitro-backup_en.qm"_s)) // "1 day", "2 days"
+    if (plurals.load(u":/i18n/waldrich-backup_en.qm"_s)) // "1 day", "2 days"
         app.installTranslator(&plurals);
-    if (translator.load(QLocale(), u"vitro-backup"_s, u"_"_s, u":/i18n"_s))
+    if (translator.load(QLocale(), u"waldrich-backup"_s, u"_"_s, u":/i18n"_s))
         app.installTranslator(&translator);
     QCommandLineParser parser;
-    parser.setApplicationDescription(u"Makes the backups of Vitro Backup"_s);
+    parser.setApplicationDescription(u"Makes the backups of Waldrich Backup"_s);
     parser.addHelpOption();
     parser.addVersionOption();
     parser.process(app);

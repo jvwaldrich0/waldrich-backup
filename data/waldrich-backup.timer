@@ -1,0 +1,11 @@
+[Unit]
+Description=Waldrich Backup: once an hour, and right away when hours were missed
+
+[Timer]
+Unit=waldrich-backup-tick.service
+OnCalendar=hourly
+RandomizedDelaySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

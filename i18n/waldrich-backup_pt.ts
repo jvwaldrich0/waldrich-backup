@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1" language="es">
+<TS version="2.1" language="pt">
 <context>
     <name>AskSheet</name>
     <message>
@@ -14,22 +14,22 @@
     <message>
         <location filename="../src/desk.cpp" line="150"/>
         <source>It can only be saved on this computer or a disk of it.</source>
-        <translation>Solo se puede guardar en este equipo o en un disco suyo.</translation>
+        <translation>Só dá para salvar neste computador ou em um disco dele.</translation>
     </message>
     <message>
         <location filename="../src/desk.cpp" line="160"/>
         <source>Recovery sheet</source>
-        <translation>Hoja de recuperación</translation>
+        <translation>Folha de recuperação</translation>
     </message>
     <message>
         <location filename="../src/desk.cpp" line="197"/>
         <source>Today</source>
-        <translation>Hoy</translation>
+        <translation>Hoje</translation>
     </message>
     <message>
         <location filename="../src/desk.cpp" line="197"/>
         <source>Yesterday</source>
-        <translation>Ayer</translation>
+        <translation>Ontem</translation>
     </message>
     <message>
         <location filename="../src/desk.cpp" line="204"/>
@@ -39,22 +39,22 @@
     <message>
         <location filename="../src/desk.cpp" line="204"/>
         <source>just now</source>
-        <translation>ahora mismo</translation>
+        <translation>agora há pouco</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/desk.cpp" line="204"/>
         <source>%n minute(s) ago</source>
-        <translation><numerusform>hace %n minuto</numerusform><numerusform>hace %n minutos</numerusform></translation>
+        <translation><numerusform>há %n minuto</numerusform><numerusform>há %n minutos</numerusform></translation>
     </message>
     <message numerus="yes">
         <location filename="../src/desk.cpp" line="204"/>
         <source>%n hour(s) ago</source>
-        <translation><numerusform>hace %n hora</numerusform><numerusform>hace %n horas</numerusform></translation>
+        <translation><numerusform>há %n hora</numerusform><numerusform>há %n horas</numerusform></translation>
     </message>
     <message numerus="yes">
         <location filename="../src/desk.cpp" line="204"/>
         <source>%n day(s) ago</source>
-        <translation><numerusform>hace %n día</numerusform><numerusform>hace %n días</numerusform></translation>
+        <translation><numerusform>há %n dia</numerusform><numerusform>há %n dias</numerusform></translation>
     </message>
 </context>
 <context>
@@ -62,17 +62,17 @@
     <message numerus="yes">
         <location filename="../qml/ListSheet.qml" line="59"/>
         <source>And %n more.</source>
-        <translation><numerusform>Y %n más.</numerusform><numerusform>Y %n más.</numerusform></translation>
+        <translation><numerusform>E mais %n.</numerusform><numerusform>E mais %n.</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/ListSheet.qml" line="61"/>
         <source>Done</source>
-        <translation>Listo</translation>
+        <translation>Concluído</translation>
     </message>
     <message>
         <location filename="../qml/ListSheet.qml" line="62"/>
         <source>Copy the list</source>
-        <translation>Copiar la lista</translation>
+        <translation>Copiar a lista</translation>
     </message>
 </context>
 <context>
@@ -80,17 +80,17 @@
     <message>
         <location filename="../qml/Main.qml" line="11"/>
         <source>Welcome</source>
-        <translation>Bienvenida</translation>
+        <translation>Boas-vindas</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="11"/>
         <source>Set up backups</source>
-        <translation>Configurar copias</translation>
+        <translation>Configurar backups</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="11"/>
         <source>Overview</source>
-        <translation>Resumen</translation>
+        <translation>Visão geral</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="11"/>
@@ -100,27 +100,27 @@
     <message>
         <location filename="../qml/Main.qml" line="11"/>
         <source>Settings</source>
-        <translation>Ajustes</translation>
+        <translation>Configurações</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="49"/>
         <source>Something else is still running.</source>
-        <translation>Todavía hay otra tarea en marcha.</translation>
+        <translation>Outra tarefa ainda está em andamento.</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="51"/>
         <source>Choose a folder in it.</source>
-        <translation>Elige una carpeta dentro de ella.</translation>
+        <translation>Escolha uma pasta dentro dela.</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="55"/>
         <source>Repair the backups?</source>
-        <translation>¿Reparar las copias?</translation>
+        <translation>Reparar os backups?</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="55"/>
         <source>All of them are read, which takes a while. What is damaged and still on this computer is stored again. Old versions of files that are damaged and exist nowhere else are gone, and are taken out of the list.</source>
-        <translation>Se leen todas, lo que tarda un rato. Lo que está dañado y sigue en este equipo se guarda de nuevo. Las versiones antiguas dañadas que no existen en ningún otro sitio se han perdido y salen de la lista.</translation>
+        <translation>Todos eles são lidos, o que demora um pouco. O que está danificado e ainda existe neste computador é guardado de novo. Versões antigas danificadas que não existem em nenhum outro lugar estão perdidas e saem da lista.</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="55"/>
@@ -130,23 +130,23 @@
     <message>
         <location filename="../qml/Main.qml" line="68"/>
         <source>What can&apos;t be read</source>
-        <translation>Lo que no se puede leer</translation>
+        <translation>O que não pode ser lido</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="68"/>
         <source>Only a backup with everything in it is a complete one. Leave these out, or ask the administrator for the right to read them.</source>
-        <translation>Solo una copia con todo dentro está completa. Deja fuera estos o pide al administrador permiso para leerlos.</translation>
+        <translation>Só um backup com tudo dentro é completo. Deixe estes de fora ou peça ao administrador permissão para lê-los.</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="73"/>
         <source>Which files?</source>
-        <translation>¿Qué archivos?</translation>
+        <translation>Quais arquivos?</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="74"/>
         <location filename="../qml/Main.qml" line="75"/>
         <source>Type the password…</source>
-        <translation>Escribir la contraseña…</translation>
+        <translation>Digitar a senha…</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="76"/>
@@ -156,22 +156,22 @@
     <message>
         <location filename="../qml/Main.qml" line="77"/>
         <source>Copy the command</source>
-        <translation>Copiar la orden</translation>
+        <translation>Copiar o comando</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="77"/>
         <source>The command was copied</source>
-        <translation>La orden se ha copiado</translation>
+        <translation>O comando foi copiado</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="78"/>
         <source>Nobody is at work there…</source>
-        <translation>Nadie está trabajando allí…</translation>
+        <translation>Ninguém está trabalhando lá…</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="78"/>
         <source>Is nobody at work there?</source>
-        <translation>¿No hay nadie trabajando allí?</translation>
+        <translation>Ninguém está trabalhando lá?</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="78"/>
@@ -179,44 +179,44 @@
 %1
 
 It is probably left of a crash. When that computer is making a backup right now, though, both could damage each other.</source>
-        <translation>Otro equipo tiene un bloqueo en las copias:
+        <translation>Outro computador tem uma trava nos backups:
 %1
 
-Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ahora mismo, los dos podrían dañarse.</translation>
+Ela provavelmente sobrou de uma falha. Mas, se aquele computador estiver fazendo um backup agora, um pode danificar o outro.</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="78"/>
         <source>Nobody is. Take the lock away</source>
-        <translation>Nadie. Quitar el bloqueo</translation>
+        <translation>Ninguém. Remover a trava</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="79"/>
         <source>Look at its key…</source>
-        <translation>Ver su clave…</translation>
+        <translation>Ver a chave dele…</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="79"/>
         <source>Is this the right computer?</source>
-        <translation>¿Es este el equipo correcto?</translation>
+        <translation>Este é o computador certo?</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="79"/>
         <source>Its key isn&apos;t the one that was accepted. When nobody set it up anew, somebody else may be answering:
 
 %1</source>
-        <translation>Su clave no es la que se aceptó. Si nadie lo ha reinstalado, puede que esté respondiendo otra persona:
+        <translation>A chave dele não é a que foi aceita. Se ninguém o reinstalou, outra pessoa pode estar respondendo no lugar dele:
 
 %1</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="79"/>
         <source>Yes, it is</source>
-        <translation>Sí, lo es</translation>
+        <translation>Sim, é ele</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="90"/>
         <source>Save the recovery sheet</source>
-        <translation>Guardar la hoja de recuperación</translation>
+        <translation>Salvar a folha de recuperação</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="154"/>
@@ -226,7 +226,7 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/Main.qml" line="166"/>
         <source>The service that makes the backups doesn&apos;t start.</source>
-        <translation>El servicio que hace las copias no arranca.</translation>
+        <translation>O serviço que faz os backups não inicia.</translation>
     </message>
 </context>
 <context>
@@ -234,17 +234,17 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/OpenSheet.qml" line="11"/>
         <source>Restore from backups that exist</source>
-        <translation>Restaurar de copias que ya existen</translation>
+        <translation>Restaurar de backups que já existem</translation>
     </message>
     <message>
         <location filename="../qml/OpenSheet.qml" line="12"/>
         <source>The place and the password are on the recovery sheet</source>
-        <translation>El lugar y la contraseña están en la hoja de recuperación</translation>
+        <translation>O lugar e a senha estão na folha de recuperação</translation>
     </message>
     <message>
         <location filename="../qml/OpenSheet.qml" line="29"/>
         <source>Password</source>
-        <translation>Contraseña</translation>
+        <translation>Senha</translation>
     </message>
     <message>
         <location filename="../qml/OpenSheet.qml" line="29"/>
@@ -254,7 +254,7 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/OpenSheet.qml" line="31"/>
         <source>One moment…</source>
-        <translation>Un momento…</translation>
+        <translation>Um momento…</translation>
     </message>
     <message>
         <location filename="../qml/OpenSheet.qml" line="31"/>
@@ -272,12 +272,12 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="16"/>
         <source>It couldn&apos;t be restored</source>
-        <translation>No se ha podido restaurar</translation>
+        <translation>Não foi possível restaurar</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="16"/>
         <source>Restored, but not everything</source>
-        <translation>Restaurado, pero no todo</translation>
+        <translation>Restaurado, mas não tudo</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="16"/>
@@ -287,7 +287,7 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message numerus="yes">
         <location filename="../qml/OutcomeSheet.qml" line="17"/>
         <source>%1 in %n file(s)</source>
-        <translation><numerusform>%1 en %n archivo</numerusform><numerusform>%1 en %n archivos</numerusform></translation>
+        <translation><numerusform>%1 em %n arquivo</numerusform><numerusform>%1 em %n arquivos</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="23"/>
@@ -297,27 +297,27 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message numerus="yes">
         <location filename="../qml/OutcomeSheet.qml" line="25"/>
         <source>And %n more.</source>
-        <translation><numerusform>Y %n más.</numerusform><numerusform>Y %n más.</numerusform></translation>
+        <translation><numerusform>E mais %n.</numerusform><numerusform>E mais %n.</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="26"/>
         <source>What was there before is kept as: %1</source>
-        <translation>Lo que había antes se ha guardado como: %1</translation>
+        <translation>O que estava lá antes foi guardado como: %1</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="27"/>
         <source>Files that are there already stayed as they are</source>
-        <translation>Los archivos que ya estaban se han quedado como están</translation>
+        <translation>Os arquivos que já estavam lá ficaram como estão</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="27"/>
         <source>Their versions from the backup are in “%1”.</source>
-        <translation>Sus versiones de la copia están en «%1».</translation>
+        <translation>As versões deles no backup estão em “%1”.</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="27"/>
         <source>Show them</source>
-        <translation>Mostrarlos</translation>
+        <translation>Mostrar</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/OutcomeSheet.qml" line="28"/>
@@ -327,32 +327,32 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="28"/>
         <source>Files that aren&apos;t whole have “damaged” in their names.</source>
-        <translation>Los archivos que no están enteros llevan «damaged» en el nombre.</translation>
+        <translation>Os arquivos que não estão inteiros têm “damaged” no nome.</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="28"/>
         <source>Which ones</source>
-        <translation>Cuáles</translation>
+        <translation>Quais</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="28"/>
         <source>What isn&apos;t whole</source>
-        <translation>Lo que no está entero</translation>
+        <translation>O que não está inteiro</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="28"/>
         <source>nothing of it could be read</source>
-        <translation>no se ha podido leer nada</translation>
+        <translation>nada dele pôde ser lido</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="29"/>
         <source>The files belong to you. Who else owned them can only be restored by the administrator.</source>
-        <translation>Los archivos te pertenecen. Si eran de otra persona, solo el administrador puede restaurar el dueño.</translation>
+        <translation>Os arquivos pertencem a você. Se eram de outra pessoa, só o administrador pode restaurar o dono.</translation>
     </message>
     <message>
         <location filename="../qml/OutcomeSheet.qml" line="30"/>
         <source>Done</source>
-        <translation>Listo</translation>
+        <translation>Concluído</translation>
     </message>
 </context>
 <context>
@@ -360,28 +360,28 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/OverviewPage.qml" line="15"/>
         <source>Looking at the files</source>
-        <translation>Mirando los archivos</translation>
+        <translation>Olhando os arquivos</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="15"/>
         <source>Copying what is new</source>
-        <translation>Copiando lo nuevo</translation>
+        <translation>Copiando o que é novo</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="15"/>
         <source>Looking for what changed meanwhile</source>
-        <translation>Buscando lo que ha cambiado mientras tanto</translation>
+        <translation>Procurando o que mudou enquanto isso</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="15"/>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>Taking old backups away</source>
-        <translation>Quitando copias antiguas</translation>
+        <translation>Removendo backups antigos</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="15"/>
         <source>Reading a part of the backups again</source>
-        <translation>Releyendo una parte de las copias</translation>
+        <translation>Relendo uma parte dos backups</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="15"/>
@@ -397,7 +397,7 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/OverviewPage.qml" line="15"/>
         <source>Putting everything in its place</source>
-        <translation>Poniendo todo en su sitio</translation>
+        <translation>Colocando tudo no lugar</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="16"/>
@@ -407,62 +407,62 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>Backing up</source>
-        <translation>Haciendo una copia</translation>
+        <translation>Fazendo backup</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>Checking the backups</source>
-        <translation>Comprobando las copias</translation>
+        <translation>Verificando os backups</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>Repairing the backups</source>
-        <translation>Reparando las copias</translation>
+        <translation>Reparando os backups</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>One moment…</source>
-        <translation>Un momento…</translation>
+        <translation>Um momento…</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>The last backup is incomplete</source>
-        <translation>La última copia está incompleta</translation>
+        <translation>O último backup está incompleto</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>The backups are damaged</source>
-        <translation>Las copias están dañadas</translation>
+        <translation>Os backups estão danificados</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>The last backup failed</source>
-        <translation>La última copia ha fallado</translation>
+        <translation>O último backup falhou</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>Something was lost in the backups</source>
-        <translation>Se ha perdido algo en las copias</translation>
+        <translation>Algo se perdeu nos backups</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>The last backup is much smaller</source>
-        <translation>La última copia es mucho más pequeña</translation>
+        <translation>O último backup é bem menor</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>There is no recent backup</source>
-        <translation>No hay ninguna copia reciente</translation>
+        <translation>Não há backup recente</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>Your files are safe</source>
-        <translation>Tus archivos están a salvo</translation>
+        <translation>Seus arquivos estão protegidos</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="46"/>
         <source>No backup yet</source>
-        <translation>Todavía no hay copias</translation>
+        <translation>Nenhum backup ainda</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="47"/>
@@ -472,22 +472,22 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/OverviewPage.qml" line="47"/>
         <source>Some old versions were damaged and couldn&apos;t be made anew. What is on this computer now is stored completely.</source>
-        <translation>Algunas versiones antiguas estaban dañadas y no se han podido rehacer. Lo que hay ahora en este equipo está guardado por completo.</translation>
+        <translation>Algumas versões antigas estavam danificadas e não puderam ser refeitas. O que está neste computador agora está guardado por completo.</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="47"/>
         <source>It has %1, the one before had %2. Were these files deleted on purpose? Until you say so, no old backup goes.</source>
-        <translation>Tiene %1, la anterior tenía %2. ¿Se borraron esos archivos a propósito? Hasta que lo digas, no se borra ninguna copia antigua.</translation>
+        <translation>Ele tem %1, o anterior tinha %2. Esses arquivos foram excluídos de propósito? Até você dizer que sim, nenhum backup antigo sai.</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="47"/>
         <source>The last complete backup was made %1.</source>
-        <translation>La última copia completa se hizo %1.</translation>
+        <translation>O último backup completo foi feito %1.</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="47"/>
         <source>The first one takes the longest. After it only what changed is copied.</source>
-        <translation>La primera es la que más tarda. Después solo se copia lo que ha cambiado.</translation>
+        <translation>O primeiro é o mais demorado. Depois dele só é copiado o que mudou.</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="56"/>
@@ -498,165 +498,165 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
         <location filename="../qml/OverviewPage.qml" line="57"/>
         <location filename="../qml/OverviewPage.qml" line="60"/>
         <source>Back up now</source>
-        <translation>Hacer una copia ahora</translation>
+        <translation>Fazer backup agora</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="58"/>
         <source>Try again now</source>
-        <translation>Intentarlo de nuevo ahora</translation>
+        <translation>Tentar de novo agora</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="59"/>
         <source>Yes, on purpose</source>
-        <translation>Sí, a propósito</translation>
+        <translation>Sim, de propósito</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="59"/>
         <source>I understand</source>
-        <translation>Entendido</translation>
+        <translation>Entendi</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/OverviewPage.qml" line="66"/>
         <location filename="../qml/OverviewPage.qml" line="95"/>
         <source>%n backup(s)</source>
-        <translation><numerusform>%n copia</numerusform><numerusform>%n copias</numerusform></translation>
+        <translation><numerusform>%n backup</numerusform><numerusform>%n backups</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="102"/>
         <source>The oldest is of %1.</source>
-        <translation>La más antigua es de %1.</translation>
+        <translation>O mais antigo é de %1.</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="103"/>
         <source>Look inside</source>
-        <translation>Mirar dentro</translation>
+        <translation>Ver por dentro</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="113"/>
         <source>The last one</source>
-        <translation>La última</translation>
+        <translation>O último</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/OverviewPage.qml" line="115"/>
         <source>%1 in %n file(s)</source>
-        <translation><numerusform>%1 en %n archivo</numerusform><numerusform>%1 en %n archivos</numerusform></translation>
+        <translation><numerusform>%1 em %n arquivo</numerusform><numerusform>%1 em %n arquivos</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="116"/>
         <source>%1 were new</source>
-        <translation>%1 eran nuevos</translation>
+        <translation>%1 eram novos</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="116"/>
         <source>so much room it took</source>
-        <translation>es el espacio que ocupó</translation>
+        <translation>foi o espaço que ele ocupou</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/OverviewPage.qml" line="117"/>
         <source>%n file(s) couldn&apos;t be read</source>
-        <translation><numerusform>%n archivo no se pudo leer</numerusform><numerusform>%n archivos no se pudieron leer</numerusform></translation>
+        <translation><numerusform>%n arquivo não pôde ser lido</numerusform><numerusform>%n arquivos não puderam ser lidos</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="117"/>
         <location filename="../qml/OverviewPage.qml" line="118"/>
         <location filename="../qml/OverviewPage.qml" line="119"/>
         <source>Which ones</source>
-        <translation>Cuáles</translation>
+        <translation>Quais</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/OverviewPage.qml" line="118"/>
         <source>%n file(s) changed meanwhile</source>
-        <translation><numerusform>%n archivo cambió mientras tanto</numerusform><numerusform>%n archivos cambiaron mientras tanto</numerusform></translation>
+        <translation><numerusform>%n arquivo mudou enquanto isso</numerusform><numerusform>%n arquivos mudaram enquanto isso</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="118"/>
         <source>their copy can be half old and half new</source>
-        <translation>su copia puede ser mitad vieja y mitad nueva</translation>
+        <translation>a cópia deles pode ser metade antiga e metade nova</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="118"/>
         <source>Changed during the backup</source>
-        <translation>Cambiaron durante la copia</translation>
+        <translation>Mudaram durante o backup</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="118"/>
         <source>The next backup has them as they are then.</source>
-        <translation>La próxima copia los tendrá como estén entonces.</translation>
+        <translation>O próximo backup os terá como estiverem naquele momento.</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/OverviewPage.qml" line="119"/>
         <source>%n database(s) were in use</source>
-        <translation><numerusform>%n base de datos estaba en uso</numerusform><numerusform>%n bases de datos estaban en uso</numerusform></translation>
+        <translation><numerusform>%n banco de dados estava em uso</numerusform><numerusform>%n bancos de dados estavam em uso</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="119"/>
         <source>Databases in use</source>
-        <translation>Bases de datos en uso</translation>
+        <translation>Bancos de dados em uso</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="119"/>
         <source>Their copy may not open when a program wrote to them just then.</source>
-        <translation>Su copia puede no abrirse si un programa escribió en ellas justo entonces.</translation>
+        <translation>A cópia deles pode não abrir se um programa gravou neles bem naquela hora.</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="123"/>
         <source>What comes next</source>
-        <translation>Lo que viene</translation>
+        <translation>O que vem depois</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="124"/>
         <source>The next one starts soon</source>
-        <translation>La próxima empieza pronto</translation>
+        <translation>O próximo começa em breve</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="124"/>
         <source>The next one: %1</source>
-        <translation>La próxima: %1</translation>
+        <translation>O próximo: %1</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="124"/>
         <source>Only when you ask</source>
-        <translation>Solo cuando lo pidas</translation>
+        <translation>Só quando você pedir</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="124"/>
         <source>to %1</source>
-        <translation>en %1</translation>
+        <translation>em %1</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="125"/>
         <source>Checked %1</source>
-        <translation>Comprobado %1</translation>
+        <translation>Verificado %1</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="125"/>
         <source>Not checked yet</source>
-        <translation>Todavía sin comprobar</translation>
+        <translation>Ainda não verificado</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="125"/>
         <source>each week a part of the data is read again</source>
-        <translation>cada semana se relee una parte de los datos</translation>
+        <translation>toda semana uma parte dos dados é relida</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="126"/>
         <source>Something was restored %1</source>
-        <translation>Se restauró algo %1</translation>
+        <translation>Algo foi restaurado %1</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="126"/>
         <source>Nothing was ever restored</source>
-        <translation>Nunca se ha restaurado nada</translation>
+        <translation>Nada foi restaurado até hoje</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="126"/>
         <source>only that shows that a backup is good. Try it with one file: nothing is replaced.</source>
-        <translation>solo eso demuestra que una copia es buena. Pruébalo con un archivo: no se reemplaza nada.</translation>
+        <translation>só isso mostra que um backup é bom. Experimente com um arquivo: nada é substituído.</translation>
     </message>
     <message>
         <location filename="../qml/OverviewPage.qml" line="126"/>
         <source>Try it</source>
-        <translation>Probar</translation>
+        <translation>Experimentar</translation>
     </message>
 </context>
 <context>
@@ -664,27 +664,27 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/PasswordSheet.qml" line="10"/>
         <source>The password of the backups</source>
-        <translation>La contraseña de las copias</translation>
+        <translation>A senha dos backups</translation>
     </message>
     <message>
         <location filename="../qml/PasswordSheet.qml" line="11"/>
         <source>It is on the recovery sheet</source>
-        <translation>Está en la hoja de recuperación</translation>
+        <translation>Ela está na folha de recuperação</translation>
     </message>
     <message>
         <location filename="../qml/PasswordSheet.qml" line="26"/>
         <source>It is right, but no wallet keeps it. It is forgotten when you log out.</source>
-        <translation>Es correcta, pero ninguna cartera la guarda. Se olvidará cuando cierres la sesión.</translation>
+        <translation>Ela está certa, mas nenhuma carteira a guarda. Será esquecida quando você sair.</translation>
     </message>
     <message>
         <location filename="../qml/PasswordSheet.qml" line="26"/>
         <source>It is right, and in the wallet now.</source>
-        <translation>Es correcta y ahora está en la cartera.</translation>
+        <translation>Ela está certa e agora está na carteira.</translation>
     </message>
     <message>
         <location filename="../qml/PasswordSheet.qml" line="29"/>
         <source>Password</source>
-        <translation>Contraseña</translation>
+        <translation>Senha</translation>
     </message>
     <message>
         <location filename="../qml/PasswordSheet.qml" line="29"/>
@@ -694,12 +694,12 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/PasswordSheet.qml" line="31"/>
         <source>One moment…</source>
-        <translation>Un momento…</translation>
+        <translation>Um momento…</translation>
     </message>
     <message>
         <location filename="../qml/PasswordSheet.qml" line="31"/>
         <source>Use it</source>
-        <translation>Usarla</translation>
+        <translation>Usar</translation>
     </message>
     <message>
         <location filename="../qml/PasswordSheet.qml" line="32"/>
@@ -720,131 +720,131 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/PlaceForm.qml" line="42"/>
         <source>Is this the right computer?</source>
-        <translation>¿Es este el equipo correcto?</translation>
+        <translation>Este é o computador certo?</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="42"/>
         <source>It is the first time that %1 is asked. Compare this with what its owner says, or with what it shows itself:
 
 %2</source>
-        <translation>Es la primera vez que se pregunta a %1. Compara esto con lo que diga su dueño o con lo que muestre el propio equipo:
+        <translation>É a primeira vez que %1 é consultado. Compare isto com o que o dono dele diz ou com o que ele mesmo mostra:
 
 %2</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="42"/>
         <source>Yes, it is</source>
-        <translation>Sí, lo es</translation>
+        <translation>Sim, é ele</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="42"/>
         <source>From now on only a computer with this key is accepted</source>
-        <translation>A partir de ahora solo se acepta un equipo con esta clave</translation>
+        <translation>De agora em diante só um computador com esta chave é aceito</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="86"/>
         <source>%1 free of %2</source>
-        <translation>%1 libres de %2</translation>
+        <translation>%1 livres de %2</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="86"/>
         <source>You may not write there. Choose a folder on it that is yours.</source>
-        <translation>No puedes escribir ahí. Elige una carpeta suya que sea tuya.</translation>
+        <translation>Você não pode gravar lá. Escolha uma pasta dele que seja sua.</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="93"/>
         <source>A folder…</source>
-        <translation>Una carpeta…</translation>
+        <translation>Uma pasta…</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="93"/>
         <source>On this computer, on a disk, or on the network when it is mounted</source>
-        <translation>En este equipo, en un disco o en la red, si está montada</translation>
+        <translation>Neste computador, em um disco ou na rede, se estiver montada</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="93"/>
         <source>The folder with the backups</source>
-        <translation>La carpeta con las copias</translation>
+        <translation>A pasta com os backups</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="93"/>
         <source>The folder for the backups</source>
-        <translation>La carpeta para las copias</translation>
+        <translation>A pasta para os backups</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="95"/>
         <source>Another computer</source>
-        <translation>Otro equipo</translation>
+        <translation>Outro computador</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="95"/>
         <source>By SFTP, with an SSH key that needs no password. For instance a NAS or a server.</source>
-        <translation>Por SFTP, con una clave SSH que no pida contraseña. Por ejemplo, un NAS o un servidor.</translation>
+        <translation>Por SFTP, com uma chave SSH que não peça senha. Por exemplo, um NAS ou um servidor.</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="103"/>
         <source>Computer</source>
-        <translation>Equipo</translation>
+        <translation>Computador</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="104"/>
         <source>User</source>
-        <translation>Usuario</translation>
+        <translation>Usuário</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="104"/>
         <source>as here</source>
-        <translation>como aquí</translation>
+        <translation>como aqui</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="105"/>
         <source>Folder</source>
-        <translation>Carpeta</translation>
+        <translation>Pasta</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="106"/>
         <source>Port</source>
-        <translation>Puerto</translation>
+        <translation>Porta</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="108"/>
         <source>Try it</source>
-        <translation>Probar</translation>
+        <translation>Experimentar</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="122"/>
         <source>Looking…</source>
-        <translation>Mirando…</translation>
+        <translation>Procurando…</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="122"/>
         <source>There are no backups there.</source>
-        <translation>Ahí no hay copias.</translation>
+        <translation>Não há backups lá.</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="122"/>
         <source>There are backups there.</source>
-        <translation>Ahí hay copias.</translation>
+        <translation>Há backups lá.</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="122"/>
         <source>There are backups there already. With their password they go on, and nothing of them is lost.</source>
-        <translation>Ya hay copias ahí. Con su contraseña continúan, y no se pierde nada.</translation>
+        <translation>Já há backups lá. Com a senha deles, eles continuam, e nada se perde.</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="122"/>
         <source>The backups go to %1</source>
-        <translation>Las copias van a %1</translation>
+        <translation>Os backups vão para %1</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="125"/>
         <source>%1 are free.</source>
-        <translation>Hay %1 libres.</translation>
+        <translation>%1 estão livres.</translation>
     </message>
     <message>
         <location filename="../qml/PlaceForm.qml" line="126"/>
         <source>This is the same disk as the one with your files. When it breaks or is stolen, the backups are gone with it. It only helps against files that are deleted by mistake.</source>
-        <translation>Es el mismo disco que el de tus archivos. Si se rompe o lo roban, las copias se van con él. Solo ayuda contra archivos borrados por error.</translation>
+        <translation>Este é o mesmo disco dos seus arquivos. Se ele quebrar ou for roubado, os backups vão junto. Só ajuda contra arquivos excluídos por engano.</translation>
     </message>
 </context>
 <context>
@@ -852,72 +852,72 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/Recovery.qml" line="20"/>
         <source>Without this password the backups are lost</source>
-        <translation>Sin esta contraseña las copias están perdidas</translation>
+        <translation>Sem esta senha os backups estão perdidos</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="21"/>
         <source>They are encrypted, and nobody can open them without it: not the maker of this program, not a new computer, not you. The wallet of this computer keeps it, but on the day when you need the backups this computer may be gone.</source>
-        <translation>Están cifradas, y nadie puede abrirlas sin ella: ni quien hizo este programa, ni un equipo nuevo, ni tú. La cartera de este equipo la guarda, pero el día que necesites las copias puede que este equipo ya no exista.</translation>
+        <translation>Eles são criptografados, e ninguém consegue abri-los sem ela: nem quem fez este programa, nem um computador novo, nem você. A carteira deste computador a guarda, mas no dia em que você precisar dos backups este computador pode não existir mais.</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="28"/>
         <source>Password</source>
-        <translation>Contraseña</translation>
+        <translation>Senha</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="30"/>
         <source>Put it on paper or on another device. The sheet also says where the backups are and how to open them without this program.</source>
-        <translation>Ponla en papel o en otro dispositivo. La hoja también dice dónde están las copias y cómo abrirlas sin este programa.</translation>
+        <translation>Coloque-a no papel ou em outro aparelho. A folha também diz onde estão os backups e como abri-los sem este programa.</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="34"/>
         <source>Print the sheet…</source>
-        <translation>Imprimir la hoja…</translation>
+        <translation>Imprimir a folha…</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="35"/>
         <source>Save the sheet…</source>
-        <translation>Guardar la hoja…</translation>
+        <translation>Salvar a folha…</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="35"/>
         <source>Recovery sheet</source>
-        <translation>Hoja de recuperación</translation>
+        <translation>Folha de recuperação</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="36"/>
         <source>I wrote it down</source>
-        <translation>La he apuntado</translation>
+        <translation>Eu anotei</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="37"/>
         <source>Show it again</source>
-        <translation>Mostrarla otra vez</translation>
+        <translation>Mostrar de novo</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="38"/>
         <source>Copy the password</source>
-        <translation>Copiar la contraseña</translation>
+        <translation>Copiar a senha</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="38"/>
         <source>The password was copied</source>
-        <translation>La contraseña se ha copiado</translation>
+        <translation>A senha foi copiada</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="42"/>
         <source>The sheet is saved. Now take it to another device: on this one it would be lost together with your files.</source>
-        <translation>La hoja está guardada. Ahora llévala a otro dispositivo: en este se perdería junto con tus archivos.</translation>
+        <translation>A folha foi salva. Agora leve-a para outro aparelho: neste, ela se perderia junto com os seus arquivos.</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="45"/>
         <source>Do you have it?</source>
-        <translation>¿La tienes?</translation>
+        <translation>Você está com ela?</translation>
     </message>
     <message>
         <location filename="../qml/Recovery.qml" line="46"/>
         <source>Type the second and the fifth group of the password, from the paper or the other device.</source>
-        <translation>Escribe el segundo y el quinto grupo de la contraseña, desde el papel o el otro dispositivo.</translation>
+        <translation>Digite o segundo e o quinto grupo da senha, olhando no papel ou no outro aparelho.</translation>
     </message>
 </context>
 <context>
@@ -925,12 +925,12 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/RecoverySheet.qml" line="11"/>
         <source>Recovery sheet</source>
-        <translation>Hoja de recuperación</translation>
+        <translation>Folha de recuperação</translation>
     </message>
     <message>
         <location filename="../qml/RecoverySheet.qml" line="17"/>
         <source>Done</source>
-        <translation>Listo</translation>
+        <translation>Concluído</translation>
     </message>
 </context>
 <context>
@@ -938,42 +938,42 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/RestorePage.qml" line="24"/>
         <source>deleted</source>
-        <translation>borrado</translation>
+        <translation>excluído</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="24"/>
         <source>changed</source>
-        <translation>cambió</translation>
+        <translation>mudou</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="102"/>
         <source>Backups in %1</source>
-        <translation>Copias en %1</translation>
+        <translation>Backups em %1</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="103"/>
         <source>Close them</source>
-        <translation>Cerrarlas</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="119"/>
         <source>Backups</source>
-        <translation>Copias</translation>
+        <translation>Backups</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="135"/>
         <source>incomplete</source>
-        <translation>incompleta</translation>
+        <translation>incompleto</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="142"/>
         <source>Find a file in all backups</source>
-        <translation>Buscar un archivo en todas las copias</translation>
+        <translation>Procurar um arquivo em todos os backups</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="142"/>
         <source>Back to the folders</source>
-        <translation>Volver a las carpetas</translation>
+        <translation>Voltar às pastas</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="142"/>
@@ -983,18 +983,18 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/RestorePage.qml" line="151"/>
         <source>The folder above</source>
-        <translation>La carpeta superior</translation>
+        <translation>A pasta acima</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="153"/>
         <source>The other folders of this backup</source>
-        <translation>Las otras carpetas de esta copia</translation>
+        <translation>As outras pastas deste backup</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="169"/>
         <location filename="../qml/RestorePage.qml" line="212"/>
         <source>Files</source>
-        <translation>Archivos</translation>
+        <translation>Arquivos</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="196"/>
@@ -1004,42 +1004,42 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message numerus="yes">
         <location filename="../qml/RestorePage.qml" line="234"/>
         <source>in %n backup(s)</source>
-        <translation><numerusform>en %n copia</numerusform><numerusform>en %n copias</numerusform></translation>
+        <translation><numerusform>em %n backup</numerusform><numerusform>em %n backups</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="238"/>
         <source>Nothing with this name is in the backups.</source>
-        <translation>No hay nada con este nombre en las copias.</translation>
+        <translation>Não há nada com este nome nos backups.</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="238"/>
         <source>There is no backup yet.</source>
-        <translation>Todavía no hay ninguna copia.</translation>
+        <translation>Ainda não há backup.</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="238"/>
         <source>This folder is empty.</source>
-        <translation>Esta carpeta está vacía.</translation>
+        <translation>Esta pasta está vazia.</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="239"/>
         <source>Looking…</source>
-        <translation>Mirando…</translation>
+        <translation>Procurando…</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/RestorePage.qml" line="245"/>
         <source>%n chosen</source>
-        <translation><numerusform>%n elegido</numerusform><numerusform>%n elegidos</numerusform></translation>
+        <translation><numerusform>%n escolhido</numerusform><numerusform>%n escolhidos</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="245"/>
         <source>Choose what you want back</source>
-        <translation>Elige lo que quieres recuperar</translation>
+        <translation>Escolha o que você quer de volta</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="250"/>
         <source>All of this folder…</source>
-        <translation>Toda esta carpeta…</translation>
+        <translation>Esta pasta toda…</translation>
     </message>
     <message>
         <location filename="../qml/RestorePage.qml" line="251"/>
@@ -1052,123 +1052,123 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/RestoreSheet.qml" line="23"/>
         <source>Restore “%1”</source>
-        <translation>Restaurar «%1»</translation>
+        <translation>Restaurar “%1”</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/RestoreSheet.qml" line="23"/>
         <source>Restore %n thing(s)</source>
-        <translation><numerusform>Restaurar %n elemento</numerusform><numerusform>Restaurar %n elementos</numerusform></translation>
+        <translation><numerusform>Restaurar %n item</numerusform><numerusform>Restaurar %n itens</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="24"/>
         <source>From the backup of %1</source>
-        <translation>De la copia de %1</translation>
+        <translation>Do backup de %1</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="39"/>
         <source>Where shall it go?</source>
-        <translation>¿Adónde va?</translation>
+        <translation>Para onde vai?</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="76"/>
         <source>Something else is still running.</source>
-        <translation>Todavía hay otra tarea en marcha.</translation>
+        <translation>Outra tarefa ainda está em andamento.</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="111"/>
         <source>Beside what is there</source>
-        <translation>Junto a lo que hay</translation>
+        <translation>Ao lado do que está lá</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="111"/>
         <source>Nothing is replaced. When a name is taken, the one from the backup gets the date in its name.</source>
-        <translation>No se reemplaza nada. Si un nombre ya existe, el de la copia lleva la fecha en el nombre.</translation>
+        <translation>Nada é substituído. Se um nome já existir, o do backup ganha a data no nome.</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="112"/>
         <source>In another folder…</source>
-        <translation>En otra carpeta…</translation>
+        <translation>Em outra pasta…</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="112"/>
         <source>Nothing is replaced there either.</source>
-        <translation>Allí tampoco se reemplaza nada.</translation>
+        <translation>Lá também nada é substituído.</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="113"/>
         <source>Into your home folder</source>
-        <translation>En tu carpeta personal</translation>
+        <translation>Na sua pasta pessoal</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="113"/>
         <source>Only what is missing</source>
-        <translation>Solo lo que falta</translation>
+        <translation>Só o que está faltando</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="113"/>
         <source>Everything in it goes to its place. What is there already stays, and its version from the backup goes into a folder “Restored”.</source>
-        <translation>Todo va a su sitio. Lo que ya está se queda, y su versión de la copia va a una carpeta «Restored».</translation>
+        <translation>Tudo vai para o seu lugar. O que já está lá fica, e a versão do backup vai para uma pasta “Restored”.</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="113"/>
         <source>What was deleted comes back to its place. What is there stays, and its version from the backup goes into a folder “Restored”.</source>
-        <translation>Lo que se borró vuelve a su sitio. Lo que hay se queda, y su versión de la copia va a una carpeta «Restored».</translation>
+        <translation>O que foi excluído volta para o seu lugar. O que está lá fica, e a versão do backup vai para uma pasta “Restored”.</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="114"/>
         <source>In the place of what is there</source>
-        <translation>En lugar de lo que hay</translation>
+        <translation>No lugar do que está lá</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="114"/>
         <source>What is there now is kept, with “replaced” and the time in its name.</source>
-        <translation>Lo que hay ahora se conserva, con «replaced» y la hora en el nombre.</translation>
+        <translation>O que está lá agora é guardado, com “replaced” e a hora no nome.</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="119"/>
         <source>Goes into %1</source>
-        <translation>Va a %1</translation>
+        <translation>Vai para %1</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="135"/>
         <source>Comparing with what is there now…</source>
-        <translation>Comparando con lo que hay ahora…</translation>
+        <translation>Comparando com o que está lá agora…</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="135"/>
         <source>Nothing is there now, so nothing is replaced.</source>
-        <translation>Ahora no hay nada, así que no se reemplaza nada.</translation>
+        <translation>Não há nada lá agora, então nada é substituído.</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="135"/>
         <source>What is there is the same as in the backup.</source>
-        <translation>Lo que hay es igual que en la copia.</translation>
+        <translation>O que está lá é igual ao backup.</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/RestoreSheet.qml" line="135"/>
         <source>%n file(s) go back to an older state.</source>
-        <translation><numerusform>%n archivo vuelve a un estado anterior.</numerusform><numerusform>%n archivos vuelven a un estado anterior.</numerusform></translation>
+        <translation><numerusform>%n arquivo volta a um estado anterior.</numerusform><numerusform>%n arquivos voltam a um estado anterior.</numerusform></translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/RestoreSheet.qml" line="135"/>
         <source>%n file(s) aren&apos;t in the backup and will only be in the replaced folder.</source>
-        <translation><numerusform>%n archivo no está en la copia y quedará solo en la carpeta reemplazada.</numerusform><numerusform>%n archivos no están en la copia y quedarán solo en la carpeta reemplazada.</numerusform></translation>
+        <translation><numerusform>%n arquivo não está no backup e ficará só na pasta substituída.</numerusform><numerusform>%n arquivos não estão no backup e ficarão só na pasta substituída.</numerusform></translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/RestoreSheet.qml" line="135"/>
         <source>%n deleted file(s) come back.</source>
-        <translation><numerusform>%n archivo borrado vuelve.</numerusform><numerusform>%n archivos borrados vuelven.</numerusform></translation>
+        <translation><numerusform>%n arquivo excluído volta.</numerusform><numerusform>%n arquivos excluídos voltam.</numerusform></translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/RestoreSheet.qml" line="120"/>
         <location filename="../qml/RestoreSheet.qml" line="137"/>
         <source>And %n more.</source>
-        <translation><numerusform>Y %n más.</numerusform><numerusform>Y %n más.</numerusform></translation>
+        <translation><numerusform>E mais %n.</numerusform><numerusform>E mais %n.</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="141"/>
         <source>Replace</source>
-        <translation>Reemplazar</translation>
+        <translation>Substituir</translation>
     </message>
     <message>
         <location filename="../qml/RestoreSheet.qml" line="141"/>
@@ -1186,33 +1186,33 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../src/service.cpp" line="125"/>
         <source>A restoring was cut off</source>
-        <translation>Una restauración se interrumpió</translation>
+        <translation>Uma restauração foi interrompida</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="125"/>
         <source>What was there before is kept: %1</source>
-        <translation>Lo que había antes se conserva: %1</translation>
+        <translation>O que estava lá antes foi guardado: %1</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="296"/>
         <source>The last backup is much smaller</source>
-        <translation>La última copia es mucho más pequeña</translation>
+        <translation>O último backup é bem menor</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="296"/>
         <source>Before: %1. Now: %2. Until you say that this is right, no old backup is deleted.</source>
-        <translation>Antes: %1. Ahora: %2. Hasta que digas que está bien, no se borra ninguna copia antigua.</translation>
+        <translation>Antes: %1. Agora: %2. Até você dizer que está certo, nenhum backup antigo é excluído.</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="356"/>
         <source>The backups are in order</source>
-        <translation>Las copias están en orden</translation>
+        <translation>Os backups estão em ordem</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="509"/>
         <location filename="../src/service.cpp" line="556"/>
-        <source>Vitro Backup: password of %1</source>
-        <translation>Vitro Backup: contraseña de %1</translation>
+        <source>Waldrich Backup: password of %1</source>
+        <translation>Waldrich Backup: senha de %1</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="702"/>
@@ -1222,42 +1222,42 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../src/service.cpp" line="702"/>
         <source>Restored, but not everything</source>
-        <translation>Restaurado, pero no todo</translation>
+        <translation>Restaurado, mas não tudo</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="702"/>
         <source>It couldn&apos;t be restored</source>
-        <translation>No se ha podido restaurar</translation>
+        <translation>Não foi possível restaurar</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="735"/>
         <source>There is no recent backup</source>
-        <translation>No hay ninguna copia reciente</translation>
+        <translation>Não há backup recente</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="754"/>
         <source>The backup is incomplete</source>
-        <translation>La copia está incompleta</translation>
+        <translation>O backup está incompleto</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="754"/>
         <source>The backups are damaged</source>
-        <translation>Las copias están dañadas</translation>
+        <translation>Os backups estão danificados</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="754"/>
         <source>The backup failed</source>
-        <translation>La copia ha fallado</translation>
+        <translation>O backup falhou</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/service.cpp" line="766"/>
         <source>The last complete backup is %n day(s) old</source>
-        <translation><numerusform>La última copia completa tiene %n día</numerusform><numerusform>La última copia completa tiene %n días</numerusform></translation>
+        <translation><numerusform>O último backup completo tem %n dia</numerusform><numerusform>O último backup completo tem %n dias</numerusform></translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="766"/>
         <source>There is no complete backup yet</source>
-        <translation>Todavía no hay ninguna copia completa</translation>
+        <translation>Ainda não há nenhum backup completo</translation>
     </message>
     <message>
         <location filename="../src/service.cpp" line="788"/>
@@ -1270,57 +1270,57 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/SettingsPage.qml" line="21"/>
         <source>The clock of this computer doesn&apos;t fit to the times of the backups, so none is deleted.</source>
-        <translation>El reloj de este equipo no encaja con las horas de las copias, así que no se borra ninguna.</translation>
+        <translation>O relógio deste computador não combina com as horas dos backups, então nenhum é excluído.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="22"/>
         <source>incomplete</source>
-        <translation>incompleta</translation>
+        <translation>incompleto</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/SettingsPage.qml" line="23"/>
         <source>%n backup(s) go with the next one</source>
-        <translation><numerusform>%n copia se va con la próxima</numerusform><numerusform>%n copias se van con la próxima</numerusform></translation>
+        <translation><numerusform>%n backup sai com o próximo</numerusform><numerusform>%n backups saem com o próximo</numerusform></translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/SettingsPage.qml" line="23"/>
         <source>%n stay(s).</source>
-        <translation><numerusform>%n se queda.</numerusform><numerusform>%n se quedan.</numerusform></translation>
+        <translation><numerusform>%n fica.</numerusform><numerusform>%n ficam.</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="23"/>
         <source>With these rules all of them stay.</source>
-        <translation>Con estas reglas se quedan todas.</translation>
+        <translation>Com estas regras todos ficam.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="34"/>
         <source>Which ones would go now?</source>
-        <translation>¿Cuáles se irían ahora?</translation>
+        <translation>Quais sairiam agora?</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="35"/>
         <source>What is kept…</source>
-        <translation>Lo que se guarda…</translation>
+        <translation>O que é guardado…</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="39"/>
         <source>The backups</source>
-        <translation>Las copias</translation>
+        <translation>Os backups</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="40"/>
         <source>Checked %1</source>
-        <translation>Comprobado %1</translation>
+        <translation>Verificado %1</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="40"/>
         <source>Not checked yet</source>
-        <translation>Todavía sin comprobar</translation>
+        <translation>Ainda não verificado</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="44"/>
         <source>Check every byte</source>
-        <translation>Comprobar cada byte</translation>
+        <translation>Verificar cada byte</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="45"/>
@@ -1330,72 +1330,72 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/SettingsPage.qml" line="49"/>
         <source>The password</source>
-        <translation>La contraseña</translation>
+        <translation>A senha</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="50"/>
         <source>The wallet of this computer keeps it for the backups. The recovery sheet is for the day when this computer is gone.</source>
-        <translation>La cartera de este equipo la guarda para las copias. La hoja de recuperación es para el día en que este equipo ya no exista.</translation>
+        <translation>A carteira deste computador a guarda para os backups. A folha de recuperação é para o dia em que este computador não existir mais.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="54"/>
         <source>Show the recovery sheet…</source>
-        <translation>Mostrar la hoja de recuperación…</translation>
+        <translation>Mostrar a folha de recuperação…</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="55"/>
         <source>Type it again…</source>
-        <translation>Escribirla otra vez…</translation>
+        <translation>Digitar de novo…</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="59"/>
         <source>Other backups</source>
-        <translation>Otras copias</translation>
+        <translation>Outros backups</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="60"/>
         <source>Look into backups of another computer, or into old ones of this one, and take files out of them. The plan here stays as it is.</source>
-        <translation>Mira copias de otro equipo, o antiguas de este, y saca archivos de ellas. El plan de aquí se queda como está.</translation>
+        <translation>Veja backups de outro computador, ou antigos deste, e tire arquivos deles. O plano daqui fica como está.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="61"/>
         <source>Open other backups…</source>
-        <translation>Abrir otras copias…</translation>
+        <translation>Abrir outros backups…</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="64"/>
         <source>No more backups</source>
-        <translation>No más copias</translation>
+        <translation>Parar os backups</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="65"/>
         <source>The plan and the password in the wallet are deleted. The backups that exist stay where they are, and the recovery sheet opens them.</source>
-        <translation>El plan y la contraseña de la cartera se borran. Las copias que existen se quedan donde están, y la hoja de recuperación las abre.</translation>
+        <translation>O plano e a senha na carteira são excluídos. Os backups que existem ficam onde estão, e a folha de recuperação os abre.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="66"/>
         <source>Stop making backups…</source>
-        <translation>Dejar de hacer copias…</translation>
+        <translation>Parar de fazer backups…</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="66"/>
         <source>Stop making backups?</source>
-        <translation>¿Dejar de hacer copias?</translation>
+        <translation>Parar de fazer backups?</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="66"/>
         <source>Do you have the recovery sheet? After this it is the only place with the password.</source>
-        <translation>¿Tienes la hoja de recuperación? Después de esto es el único sitio con la contraseña.</translation>
+        <translation>Você tem a folha de recuperação? Depois disto ela é o único lugar com a senha.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="66"/>
         <source>Stop making backups</source>
-        <translation>Dejar de hacer copias</translation>
+        <translation>Parar de fazer backups</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="66"/>
         <source>The ones that exist stay</source>
-        <translation>Las que existen se quedan</translation>
+        <translation>Os que existem ficam</translation>
     </message>
 </context>
 <context>
@@ -1403,58 +1403,58 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/SetupPage.qml" line="12"/>
         <source>What</source>
-        <translation>Qué</translation>
+        <translation>O quê</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="12"/>
         <source>Where</source>
-        <translation>Dónde</translation>
+        <translation>Onde</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="12"/>
         <source>When</source>
-        <translation>Cuándo</translation>
+        <translation>Quando</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="12"/>
         <location filename="../qml/SetupPage.qml" line="89"/>
         <source>Password</source>
-        <translation>Contraseña</translation>
+        <translation>Senha</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="66"/>
         <source>What do you want to keep?</source>
-        <translation>¿Qué quieres guardar?</translation>
+        <translation>O que você quer guardar?</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="72"/>
         <source>Where shall the backups be?</source>
-        <translation>¿Dónde van las copias?</translation>
+        <translation>Onde ficam os backups?</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="73"/>
         <source>Best on a disk that isn&apos;t always connected, or on another computer. Everything is encrypted before it gets there.</source>
-        <translation>Mejor en un disco que no esté siempre conectado, o en otro equipo. Todo se cifra antes de llegar allí.</translation>
+        <translation>De preferência em um disco que não fique sempre conectado, ou em outro computador. Tudo é criptografado antes de chegar lá.</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="79"/>
         <source>How often?</source>
-        <translation>¿Cada cuánto?</translation>
+        <translation>Com que frequência?</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="85"/>
         <source>The password of these backups</source>
-        <translation>La contraseña de estas copias</translation>
+        <translation>A senha destes backups</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="85"/>
         <source>The key to your backups</source>
-        <translation>La llave de tus copias</translation>
+        <translation>A chave dos seus backups</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="88"/>
         <source>It is on the recovery sheet. From now on the wallet of this computer keeps it too.</source>
-        <translation>Está en la hoja de recuperación. A partir de ahora también la guarda la cartera de este equipo.</translation>
+        <translation>Ela está na folha de recuperação. De agora em diante a carteira deste computador também a guarda.</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="89"/>
@@ -1464,22 +1464,22 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/SetupPage.qml" line="96"/>
         <source>Back</source>
-        <translation>Atrás</translation>
+        <translation>Voltar</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="97"/>
         <source>Next</source>
-        <translation>Siguiente</translation>
+        <translation>Avançar</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="97"/>
         <source>One moment…</source>
-        <translation>Un momento…</translation>
+        <translation>Um momento…</translation>
     </message>
     <message>
         <location filename="../qml/SetupPage.qml" line="97"/>
         <source>Make the first backup</source>
-        <translation>Hacer la primera copia</translation>
+        <translation>Fazer o primeiro backup</translation>
     </message>
 </context>
 <context>
@@ -1487,33 +1487,33 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../src/sheet.cpp" line="30"/>
         <source>/folder/of/the/disk</source>
-        <translation>/carpeta/del/disco</translation>
+        <translation>/pasta/do/disco</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="52"/>
         <location filename="../src/sheet.cpp" line="90"/>
         <source>Recovery sheet</source>
-        <translation>Hoja de recuperación</translation>
+        <translation>Folha de recuperação</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="53"/>
-        <source>Vitro Backup, %1</source>
-        <translation>Vitro Backup, %1</translation>
+        <source>Waldrich Backup, %1</source>
+        <translation>Waldrich Backup, %1</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="55"/>
         <source>Without the password on this page nobody can open the backups, not even with this program or the original computer. Keep the page away from the computer and from the disk with the backups.</source>
-        <translation>Sin la contraseña de esta página nadie puede abrir las copias, ni con este programa ni en el equipo original. Guarda la página lejos del equipo y del disco con las copias.</translation>
+        <translation>Sem a senha desta página ninguém consegue abrir os backups, nem com este programa nem no computador original. Guarde a página longe do computador e do disco com os backups.</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="57"/>
         <source>PASSWORD</source>
-        <translation>CONTRASEÑA</translation>
+        <translation>SENHA</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="67"/>
         <source>WHERE THE BACKUPS ARE</source>
-        <translation>DÓNDE ESTÁN LAS COPIAS</translation>
+        <translation>ONDE ESTÃO OS BACKUPS</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="70"/>
@@ -1522,23 +1522,23 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="72"/>
-        <source>ON ANOTHER COMPUTER, WITH VITRO BACKUP</source>
-        <translation>EN OTRO EQUIPO, CON VITRO BACKUP</translation>
+        <source>ON ANOTHER COMPUTER, WITH WALDRICH BACKUP</source>
+        <translation>EM OUTRO COMPUTADOR, COM O WALDRICH BACKUP</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="73"/>
-        <source>Install restic and Vitro Backup. Choose “Restore from backups that exist”, then the place above, and type the password. It is on github.com/jvwaldrich0/vitro-backup.</source>
-        <translation>Instala restic y Vitro Backup. Elige «Restaurar de copias que ya existen», después el lugar de arriba, y escribe la contraseña. Está en github.com/jvwaldrich0/vitro-backup.</translation>
+        <source>Install restic and Waldrich Backup. Choose “Restore from backups that exist”, then the place above, and type the password. It is on github.com/jvwaldrich0/waldrich-backup.</source>
+        <translation>Instale o restic e o Waldrich Backup. Escolha “Restaurar de backups que já existem”, depois o lugar acima, e digite a senha. Ele está em github.com/jvwaldrich0/waldrich-backup.</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="74"/>
-        <source>WITHOUT VITRO BACKUP</source>
-        <translation>SIN VITRO BACKUP</translation>
+        <source>WITHOUT WALDRICH BACKUP</source>
+        <translation>SEM O WALDRICH BACKUP</translation>
     </message>
     <message>
         <location filename="../src/sheet.cpp" line="75"/>
         <source>The backups are an ordinary repository of restic (restic.net). It asks for the password:</source>
-        <translation>Las copias son un repositorio normal de restic (restic.net). Pide la contraseña:</translation>
+        <translation>Os backups são um repositório comum do restic (restic.net). Ele pede a senha:</translation>
     </message>
 </context>
 <context>
@@ -1546,12 +1546,12 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/Side.qml" line="35"/>
         <source>Overview</source>
-        <translation>Resumen</translation>
+        <translation>Visão geral</translation>
     </message>
     <message>
         <location filename="../qml/Side.qml" line="36"/>
         <source>Welcome</source>
-        <translation>Bienvenida</translation>
+        <translation>Boas-vindas</translation>
     </message>
     <message>
         <location filename="../qml/Side.qml" line="37"/>
@@ -1561,17 +1561,17 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/Side.qml" line="38"/>
         <source>Settings</source>
-        <translation>Ajustes</translation>
+        <translation>Configurações</translation>
     </message>
     <message>
         <location filename="../qml/Side.qml" line="57"/>
         <source>Working…</source>
-        <translation>Trabajando…</translation>
+        <translation>Trabalhando…</translation>
     </message>
     <message>
         <location filename="../qml/Side.qml" line="57"/>
         <source>No backup yet</source>
-        <translation>Todavía no hay copias</translation>
+        <translation>Nenhum backup ainda</translation>
     </message>
 </context>
 <context>
@@ -1579,57 +1579,57 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/WelcomePage.qml" line="12"/>
         <source>Your files, a second time</source>
-        <translation>Tus archivos, una segunda vez</translation>
+        <translation>Seus arquivos, uma segunda vez</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="13"/>
         <source>Encrypted backups on a disk, in a folder or on another computer, by themselves, and an easy way to get each file back. Nothing is copied until you say what and where.</source>
-        <translation>Copias cifradas en un disco, en una carpeta o en otro equipo, hechas solas, y una forma fácil de recuperar cada archivo. No se copia nada hasta que digas qué y dónde.</translation>
+        <translation>Backups criptografados em um disco, em uma pasta ou em outro computador, feitos sozinhos, e um jeito fácil de ter cada arquivo de volta. Nada é copiado até você dizer o quê e onde.</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="18"/>
         <source>restic is missing</source>
-        <translation>Falta restic</translation>
+        <translation>Falta o restic</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="19"/>
         <source>It is the program that encrypts and stores the backups. This command installs it:</source>
-        <translation>Es el programa que cifra y guarda las copias. Esta orden lo instala:</translation>
+        <translation>É o programa que criptografa e guarda os backups. Este comando o instala:</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="20"/>
         <source>Copy the command</source>
-        <translation>Copiar la orden</translation>
+        <translation>Copiar o comando</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="20"/>
         <source>The command was copied</source>
-        <translation>La orden se ha copiado</translation>
+        <translation>O comando foi copiado</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="21"/>
         <source>It is there now</source>
-        <translation>Ya está</translation>
+        <translation>Agora ele está lá</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="55"/>
         <source>Set up backups</source>
-        <translation>Configurar copias</translation>
+        <translation>Configurar backups</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="55"/>
         <source>What, where, how often, and the password</source>
-        <translation>Qué, dónde, cada cuánto y la contraseña</translation>
+        <translation>O quê, onde, com que frequência e a senha</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="56"/>
         <source>Restore from backups that exist</source>
-        <translation>Restaurar de copias que ya existen</translation>
+        <translation>Restaurar de backups que já existem</translation>
     </message>
     <message>
         <location filename="../qml/WelcomePage.qml" line="56"/>
         <source>On a new computer, or from another one. It needs the disk and the password.</source>
-        <translation>En un equipo nuevo, o de otro. Hacen falta el disco y la contraseña.</translation>
+        <translation>Em um computador novo, ou de outro. Precisa do disco e da senha.</translation>
     </message>
 </context>
 <context>
@@ -1637,77 +1637,77 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>a cache, programs make it again</source>
-        <translation>una caché, los programas la rehacen</translation>
+        <translation>um cache, os programas o refazem</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>the trash</source>
-        <translation>la papelera</translation>
+        <translation>a lixeira</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>programs from Flathub, they can be downloaded again</source>
-        <translation>programas de Flathub, se pueden descargar otra vez</translation>
+        <translation>programas do Flathub, podem ser baixados de novo</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>a disk of a virtual machine</source>
-        <translation>un disco de una máquina virtual</translation>
+        <translation>um disco de máquina virtual</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>it holds backups</source>
-        <translation>contiene copias</translation>
+        <translation>contém backups</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>another disk or a network folder</source>
-        <translation>otro disco o una carpeta de red</translation>
+        <translation>outro disco ou uma pasta de rede</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>you left it out</source>
-        <translation>lo dejaste fuera</translation>
+        <translation>você deixou de fora</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>only the administrator may read it</source>
-        <translation>solo el administrador puede leerlo</translation>
+        <translation>só o administrador pode ler</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="14"/>
         <source>only the link is kept, not what is behind it</source>
-        <translation>solo se guarda el enlace, no lo que hay detrás</translation>
+        <translation>só o link é guardado, não o que está por trás dele</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="33"/>
         <source>What isn&apos;t kept</source>
-        <translation>Lo que no se guarda</translation>
+        <translation>O que não é guardado</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="39"/>
         <source>Folders</source>
-        <translation>Carpetas</translation>
+        <translation>Pastas</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="45"/>
         <source>Your home folder</source>
-        <translation>Tu carpeta personal</translation>
+        <translation>Sua pasta pessoal</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="46"/>
         <source>Don&apos;t keep this folder</source>
-        <translation>No guardar esta carpeta</translation>
+        <translation>Não guardar esta pasta</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="51"/>
         <source>Another folder…</source>
-        <translation>Otra carpeta…</translation>
+        <translation>Outra pasta…</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="51"/>
         <source>A folder that shall be kept</source>
-        <translation>Una carpeta que guardar</translation>
+        <translation>Uma pasta para guardar</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="56"/>
@@ -1717,7 +1717,7 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message numerus="yes">
         <location filename="../qml/WhatForm.qml" line="56"/>
         <source>%1 in %n file(s)</source>
-        <translation><numerusform>%1 en %n archivo</numerusform><numerusform>%1 en %n archivos</numerusform></translation>
+        <translation><numerusform>%1 em %n arquivo</numerusform><numerusform>%1 em %n arquivos</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="75"/>
@@ -1727,132 +1727,132 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message numerus="yes">
         <location filename="../qml/WhatForm.qml" line="75"/>
         <source>All %n</source>
-        <translation><numerusform>Ver %n</numerusform><numerusform>Ver los %n</numerusform></translation>
+        <translation><numerusform>Ver %n</numerusform><numerusform>Ver todos os %n</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="78"/>
         <source>Left out</source>
-        <translation>Se queda fuera</translation>
+        <translation>Fica de fora</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="79"/>
         <source>Caches</source>
-        <translation>Cachés</translation>
+        <translation>Caches</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="79"/>
         <source>Programs make them again</source>
-        <translation>Los programas las rehacen</translation>
+        <translation>Os programas os refazem</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="79"/>
         <source>Leave out caches</source>
-        <translation>Dejar fuera las cachés</translation>
+        <translation>Deixar os caches de fora</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="80"/>
         <source>The trash</source>
-        <translation>La papelera</translation>
+        <translation>A lixeira</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="80"/>
         <source>Leave out the trash</source>
-        <translation>Dejar fuera la papelera</translation>
+        <translation>Deixar a lixeira de fora</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="81"/>
         <source>Programs from Flathub</source>
-        <translation>Programas de Flathub</translation>
+        <translation>Programas do Flathub</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="81"/>
         <source>They can be downloaded again. Their settings and documents are kept.</source>
-        <translation>Se pueden descargar otra vez. Sus ajustes y documentos se guardan.</translation>
+        <translation>Podem ser baixados de novo. As configurações e os documentos deles são guardados.</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="81"/>
         <source>Leave out programs from Flathub</source>
-        <translation>Dejar fuera los programas de Flathub</translation>
+        <translation>Deixar os programas do Flathub de fora</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="82"/>
         <source>Disks of virtual machines</source>
-        <translation>Discos de máquinas virtuales</translation>
+        <translation>Discos de máquinas virtuais</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="82"/>
         <source>They are big, and change completely each time that they run</source>
-        <translation>Son grandes y cambian por completo cada vez que funcionan</translation>
+        <translation>São grandes e mudam por inteiro a cada vez que rodam</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="82"/>
         <source>Leave out disks of virtual machines</source>
-        <translation>Dejar fuera los discos de máquinas virtuales</translation>
+        <translation>Deixar os discos de máquinas virtuais de fora</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="83"/>
         <source>Other backups, other disks and network folders inside of these folders are never kept.</source>
-        <translation>Otras copias, otros discos y carpetas de red dentro de estas carpetas nunca se guardan.</translation>
+        <translation>Outros backups, outros discos e pastas de rede dentro destas pastas nunca são guardados.</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/WhatForm.qml" line="84"/>
         <source>Show all %n</source>
-        <translation><numerusform>Mostrar %n</numerusform><numerusform>Mostrar los %n</numerusform></translation>
+        <translation><numerusform>Mostrar %n</numerusform><numerusform>Mostrar todos os %n</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="87"/>
         <source>The system</source>
-        <translation>El sistema</translation>
+        <translation>O sistema</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="88"/>
         <source>Settings of the system and lists of what is installed</source>
-        <translation>Ajustes del sistema y listas de lo instalado</translation>
+        <translation>Configurações do sistema e listas do que está instalado</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="88"/>
         <source>What you may read in /etc, and the names of the packages, Flatpak programs and services. Nothing of it is restored by itself.</source>
-        <translation>Lo que puedes leer en /etc, y los nombres de los paquetes, programas Flatpak y servicios. Nada de eso se restaura solo.</translation>
+        <translation>O que você pode ler em /etc e os nomes dos pacotes, programas Flatpak e serviços. Nada disso é restaurado sozinho.</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="88"/>
         <source>Keep the settings of the system</source>
-        <translation>Guardar los ajustes del sistema</translation>
+        <translation>Guardar as configurações do sistema</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/WhatForm.qml" line="93"/>
         <source>%n of these can&apos;t be read</source>
-        <translation><numerusform>%n de estos no se puede leer</numerusform><numerusform>%n de estos no se pueden leer</numerusform></translation>
+        <translation><numerusform>%n destes não pode ser lido</numerusform><numerusform>%n destes não podem ser lidos</numerusform></translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="94"/>
         <source>With them no backup is complete. Leave them out, or ask the administrator for the right to read them.</source>
-        <translation>Con ellos ninguna copia está completa. Déjalos fuera o pide al administrador permiso para leerlos.</translation>
+        <translation>Com eles nenhum backup fica completo. Deixe-os de fora ou peça ao administrador permissão para lê-los.</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="97"/>
         <source>Show them</source>
-        <translation>Mostrarlos</translation>
+        <translation>Mostrar</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="97"/>
         <source>What can&apos;t be read</source>
-        <translation>Lo que no se puede leer</translation>
+        <translation>O que não pode ser lido</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="98"/>
         <source>Leave them out</source>
-        <translation>Dejarlos fuera</translation>
+        <translation>Deixar de fora</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="103"/>
         <source>Databases in use</source>
-        <translation>Bases de datos en uso</translation>
+        <translation>Bancos de dados em uso</translation>
     </message>
     <message>
         <location filename="../qml/WhatForm.qml" line="104"/>
         <source>A program that writes to its database during the backup can leave a copy there that doesn&apos;t open. This disk can&apos;t hold everything still for a moment, so each backup says which files changed meanwhile. Close these programs now and then when a backup runs: %1</source>
-        <translation>Un programa que escribe en su base de datos durante la copia puede dejar allí una copia que no se abre. Este disco no puede congelarlo todo por un momento, así que cada copia dice qué archivos cambiaron mientras tanto. De vez en cuando cierra estos programas durante una copia: %1</translation>
+        <translation>Um programa que grava no seu banco de dados durante o backup pode deixar lá uma cópia que não abre. Este disco não consegue congelar tudo por um instante, então cada backup diz quais arquivos mudaram enquanto isso. De vez em quando, feche estes programas durante um backup: %1</translation>
     </message>
 </context>
 <context>
@@ -1860,58 +1860,58 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/WhenForm.qml" line="13"/>
         <source>When</source>
-        <translation>Cuándo</translation>
+        <translation>Quando</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="18"/>
         <source>Every hour</source>
-        <translation>Cada hora</translation>
+        <translation>A cada hora</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="18"/>
         <source>Every day</source>
-        <translation>Cada día</translation>
+        <translation>Todo dia</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="18"/>
         <source>Every week</source>
-        <translation>Cada semana</translation>
+        <translation>Toda semana</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="18"/>
         <source>Only when I ask</source>
-        <translation>Solo cuando lo pida</translation>
+        <translation>Só quando eu pedir</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="22"/>
         <source>Also with this window closed. It waits for the disk with the backups and for the power cable, and makes up for the time that the computer was off.</source>
-        <translation>También con esta ventana cerrada. Espera al disco de las copias y al cable de corriente, y recupera el tiempo que el equipo estuvo apagado.</translation>
+        <translation>Também com esta janela fechada. Ele espera pelo disco dos backups e pela tomada, e compensa o tempo em que o computador ficou desligado.</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="22"/>
         <source>Nothing happens by itself, and nobody reminds you.</source>
-        <translation>No pasa nada por sí solo, y nadie te lo recuerda.</translation>
+        <translation>Nada acontece sozinho, e ninguém lembra você.</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="25"/>
         <source>How long</source>
-        <translation>Cuánto tiempo</translation>
+        <translation>Por quanto tempo</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="26"/>
         <location filename="../qml/WhenForm.qml" line="26"/>
         <source>Old backups go by themselves</source>
-        <translation>Las copias antiguas se van solas</translation>
+        <translation>Backups antigos saem sozinhos</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="26"/>
         <source>Never the last good one, and none while something is wrong with them</source>
-        <translation>Nunca la última buena, y ninguna mientras algo vaya mal</translation>
+        <translation>Nunca o último bom, e nenhum enquanto houver algo errado com eles</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="33"/>
         <source>Days</source>
-        <translation>Días</translation>
+        <translation>Dias</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="33"/>
@@ -1926,12 +1926,12 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/WhenForm.qml" line="33"/>
         <source>Years</source>
-        <translation>Años</translation>
+        <translation>Anos</translation>
     </message>
     <message>
         <location filename="../qml/WhenForm.qml" line="37"/>
         <source>One backup stays for each of the last %1 days, %2 weeks, %3 months and %4 years that have one.</source>
-        <translation>Se queda una copia de cada uno de los últimos %1 días, %2 semanas, %3 meses y %4 años que tengan una.</translation>
+        <translation>Fica um backup para cada um dos últimos %1 dias, %2 semanas, %3 meses e %4 anos que tiverem um.</translation>
     </message>
 </context>
 <context>
@@ -1939,7 +1939,7 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../qml/WindowButtons.qml" line="27"/>
         <source>Close</source>
-        <translation>Cerrar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location filename="../qml/WindowButtons.qml" line="27"/>
@@ -1957,132 +1957,132 @@ Probablemente quedó de un fallo. Pero si ese equipo está haciendo una copia ah
     <message>
         <location filename="../src/words.cpp" line="12"/>
         <source>Some files couldn&apos;t be read. The rest is kept.</source>
-        <translation>Algunos archivos no se pudieron leer. El resto está guardado.</translation>
+        <translation>Alguns arquivos não puderam ser lidos. O resto está guardado.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="13"/>
         <source>There are no backups at that place any more.</source>
-        <translation>Ya no hay copias en ese lugar.</translation>
+        <translation>Não há mais backups naquele lugar.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="14"/>
         <source>Another computer is working with the backups, or stopped in the middle of it.</source>
-        <translation>Otro equipo está trabajando con las copias, o se paró a la mitad.</translation>
+        <translation>Outro computador está trabalhando com os backups, ou parou no meio.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="15"/>
         <source>The password doesn&apos;t open the backups.</source>
-        <translation>La contraseña no abre las copias.</translation>
+        <translation>A senha não abre os backups.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="16"/>
         <source>There is no room left where the backups are.</source>
-        <translation>No queda espacio donde están las copias.</translation>
+        <translation>Não há mais espaço onde estão os backups.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="17"/>
         <source>The disk with the backups went away, or doesn&apos;t answer.</source>
-        <translation>El disco con las copias ha desaparecido o no responde.</translation>
+        <translation>O disco com os backups sumiu ou não responde.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="18"/>
         <source>The computer with the backups doesn&apos;t answer.</source>
-        <translation>El equipo con las copias no responde.</translation>
+        <translation>O computador com os backups não responde.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="19"/>
         <source>The computer with the backups isn&apos;t known, or isn&apos;t the same as before.</source>
-        <translation>El equipo con las copias no es conocido, o no es el mismo que antes.</translation>
+        <translation>O computador com os backups não é conhecido, ou não é o mesmo de antes.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="20"/>
         <source>The computer with the backups doesn&apos;t let you in. It needs an SSH key that works without a question.</source>
-        <translation>El equipo con las copias no te deja entrar. Hace falta una clave SSH que funcione sin preguntar nada.</translation>
+        <translation>O computador com os backups não deixa você entrar. É preciso uma chave SSH que funcione sem perguntar nada.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="21"/>
         <source>Nothing can be written there: it is read only.</source>
-        <translation>Ahí no se puede escribir: es de solo lectura.</translation>
+        <translation>Nada pode ser gravado lá: é somente leitura.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="22"/>
         <source>You may not write there.</source>
-        <translation>No puedes escribir ahí.</translation>
+        <translation>Você não pode gravar lá.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="23"/>
         <source>A part of the backups can&apos;t be read any more. Nothing old is deleted until this is repaired.</source>
-        <translation>Una parte de las copias ya no se puede leer. No se borra nada antiguo hasta que se repare.</translation>
+        <translation>Uma parte dos backups não pode mais ser lida. Nada antigo é excluído até isto ser reparado.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="24"/>
         <source>restic isn&apos;t installed. It does the work: sudo pacman -S restic</source>
-        <translation>restic no está instalado. Es quien hace el trabajo: sudo pacman -S restic</translation>
+        <translation>O restic não está instalado. É ele que faz o trabalho: sudo pacman -S restic</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="25"/>
         <source>The disk with the backups isn&apos;t connected.</source>
-        <translation>El disco con las copias no está conectado.</translation>
+        <translation>O disco com os backups não está conectado.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="26"/>
         <source>The folder with the backups isn&apos;t there.</source>
-        <translation>La carpeta con las copias no está.</translation>
+        <translation>A pasta com os backups não está lá.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="27"/>
         <source>The place for the backups is inside of what is backed up. Choose another one.</source>
-        <translation>El lugar de las copias está dentro de lo que se copia. Elige otro.</translation>
+        <translation>O lugar dos backups fica dentro do que é copiado. Escolha outro.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="28"/>
         <source>There are other things in that folder.</source>
-        <translation>Hay otras cosas en esa carpeta.</translation>
+        <translation>Há outras coisas naquela pasta.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="29"/>
         <source>There is nothing to back up.</source>
-        <translation>No hay nada que copiar.</translation>
+        <translation>Não há nada para copiar.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="30"/>
         <source>It isn&apos;t in this backup.</source>
-        <translation>No está en esta copia.</translation>
+        <translation>Não está neste backup.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="31"/>
         <source>There is no wallet that keeps the password. In System Settings, KDE Wallet turns it on.</source>
-        <translation>No hay ninguna cartera que guarde la contraseña. En Preferencias del sistema, en Cartera de KDE, se puede activar.</translation>
+        <translation>Não há carteira que guarde a senha. Nas Configurações do sistema, em Carteira do KDE, dá para ativá-la.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="32"/>
         <source>The wallet with the password is closed.</source>
-        <translation>La cartera con la contraseña está cerrada.</translation>
+        <translation>A carteira com a senha está fechada.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="33"/>
         <source>The password isn&apos;t in the wallet any more. It is on your recovery sheet.</source>
-        <translation>La contraseña ya no está en la cartera. Está en tu hoja de recuperación.</translation>
+        <translation>A senha não está mais na carteira. Ela está na sua folha de recuperação.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="34"/>
         <source>Waiting for the computer to be plugged in.</source>
-        <translation>Esperando a que el equipo se enchufe.</translation>
+        <translation>Esperando o computador ser ligado na tomada.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="35"/>
         <source>Waiting for a connection that isn&apos;t paid by use.</source>
-        <translation>Esperando una conexión que no se pague por uso.</translation>
+        <translation>Esperando uma conexão que não seja cobrada por uso.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="36"/>
         <source>It was stopped.</source>
-        <translation>Se ha detenido.</translation>
+        <translation>Foi interrompido.</translation>
     </message>
     <message>
         <location filename="../src/words.cpp" line="41"/>
         <source>Something went wrong.</source>
-        <translation>Algo ha ido mal.</translation>
+        <translation>Algo deu errado.</translation>
     </message>
 </context>
 </TS>

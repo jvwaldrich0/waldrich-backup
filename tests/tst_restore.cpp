@@ -216,7 +216,7 @@ static QByteArrayList hidden(const QByteArray &folder)
     Held::names(fd, names);
     QByteArrayList out;
     for (const std::string &one : names)
-        if (one.starts_with(".vitro-backup-"))
+        if (one.starts_with(".waldrich-backup-"))
             out << QByteArray::fromStdString(one);
     return out;
 }
@@ -241,13 +241,13 @@ void tst_restore::cutOff() // what a kill at the worst moment leaves is put righ
         w.write("home/file", "the one that was there");
         struct stat s;
         QCOMPARE(lstat(w.at("home/file").constData(), &s), 0);
-        w.write("home/.vitro-backup-x/restored/file", "from the backup");
+        w.write("home/.waldrich-backup-x/restored/file", "from the backup");
         const QByteArray phase = QByteArray(when) == "writing" || QByteArray(when) == "filling" ? when : "placing";
         if (QByteArray(when) == "after")
-            QCOMPARE(renameat2(AT_FDCWD, w.at("home/.vitro-backup-x/restored/file").constData(), AT_FDCWD, w.at("home/file").constData(), RENAME_EXCHANGE), 0);
+            QCOMPARE(renameat2(AT_FDCWD, w.at("home/.waldrich-backup-x/restored/file").constData(), AT_FDCWD, w.at("home/file").constData(), RENAME_EXCHANGE), 0);
         QFile file(note);
         QVERIFY(file.open(QIODevice::WriteOnly));
-        file.write(QJsonDocument(QJsonObject{{"phase"_L1, QString::fromLatin1(phase)}, {"parent"_L1, Text::pack(w.at("home"))}, {"stage"_L1, ".vitro-backup-x"_L1}, {"name"_L1, phase == "filling" ? "Restored"_L1 : "file"_L1}, {"kept"_L1, "file%20(replaced)"_L1}, {"ino"_L1, QString::number(s.st_ino)}, {"dev"_L1, QString::number(s.st_dev)}}).toJson());
+        file.write(QJsonDocument(QJsonObject{{"phase"_L1, QString::fromLatin1(phase)}, {"parent"_L1, Text::pack(w.at("home"))}, {"stage"_L1, ".waldrich-backup-x"_L1}, {"name"_L1, phase == "filling" ? "Restored"_L1 : "file"_L1}, {"kept"_L1, "file%20(replaced)"_L1}, {"ino"_L1, QString::number(s.st_ino)}, {"dev"_L1, QString::number(s.st_dev)}}).toJson());
         file.close();
         const QStringList said = Placing::tidy();
         QVERIFY(!QFile::exists(note));
@@ -573,7 +573,7 @@ void tst_restore::cleaned()
         QProcessEnvironment around = QProcessEnvironment::systemEnvironment();
         around.insert(u"RESTIC_PASSWORD"_s, u"correct horse battery"_s);
         restic.setProcessEnvironment(around);
-        QStringList words{u"-r"_s, QFile::decodeName(w.at("disk")), u"backup"_s, u"-q"_s, u"--tag"_s, u"vitro-backup"_s, u"--tag"_s, u"plan-"_s + w.plan.id, u"--time"_s, QDateTime::fromMSecsSinceEpoch(now - day * Policy::Day).toString(u"yyyy-MM-dd HH:mm:ss"_s), QFile::decodeName(w.at("home"))};
+        QStringList words{u"-r"_s, QFile::decodeName(w.at("disk")), u"backup"_s, u"-q"_s, u"--tag"_s, u"waldrich-backup"_s, u"--tag"_s, u"plan-"_s + w.plan.id, u"--time"_s, QDateTime::fromMSecsSinceEpoch(now - day * Policy::Day).toString(u"yyyy-MM-dd HH:mm:ss"_s), QFile::decodeName(w.at("home"))};
         if (day != 1) // the last one before today wasn't complete
             words.insert(3, u"--tag=complete"_s);
         restic.start(u"restic"_s, words);

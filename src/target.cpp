@@ -255,7 +255,7 @@ bool Targets::plausible(const Target &target)
     return host.match(target.host).hasMatch() && (target.user.isEmpty() || user.match(target.user).hasMatch()) && target.port >= 0 && target.port < 65536 && target.path.startsWith('/') && !target.path.contains('\n') && !target.path.contains('\0');
 }
 
-QString Targets::known() { return QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + u"/vitro-backup/known_hosts"_s; }
+QString Targets::known() { return QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + u"/waldrich-backup/known_hosts"_s; }
 
 QByteArrayList Targets::ssh(const Target &target)
 {

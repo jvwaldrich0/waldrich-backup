@@ -58,7 +58,7 @@ bool waiting(const QString &word) { return word == "disk"_L1 || word == "folder"
 Service::Around Service::Around::real()
 {
     Around out;
-    const auto place = [](QStandardPaths::StandardLocation what) { return QStandardPaths::writableLocation(what) + u"/vitro-backup"_s; };
+    const auto place = [](QStandardPaths::StandardLocation what) { return QStandardPaths::writableLocation(what) + u"/waldrich-backup"_s; };
     out.config = place(QStandardPaths::GenericConfigLocation);
     out.state = Engine::notes().section(u'/', 0, -2);
     out.work.home = Mounts::real(QFile::encodeName(QDir::homePath()));
@@ -506,7 +506,7 @@ QString Service::Setup(const QString &plan, const QDBusUnixFileDescriptor &passw
         if (!out["result"_L1].toString().isEmpty())
             return out;
         // the wallet first: a repository whose password nobody keeps would be of no use
-        const Vault::Answer kept = vault->write(wanted.id, tr("Vitro Backup: password of %1").arg(wanted.target.name()), given);
+        const Vault::Answer kept = vault->write(wanted.id, tr("Waldrich Backup: password of %1").arg(wanted.target.name()), given);
         if (!kept.password)
             return Work::failed(kept.problem.isEmpty() ? u"walletMissing"_s : kept.problem, kept.detail);
         if (!out["exists"_L1].toBool())
@@ -539,8 +539,8 @@ void Service::units(bool on)
 {
     if (!m_around.units)
         return;
-    QProcess::startDetached(u"systemctl"_s, on ? QStringList{u"--user"_s, u"enable"_s, u"--now"_s, u"vitro-backup.timer"_s} : QStringList{u"--user"_s, u"disable"_s, u"--now"_s, u"vitro-backup.timer"_s});
-    QProcess::startDetached(u"systemctl"_s, {u"--user"_s, on ? u"enable"_s : u"disable"_s, u"vitro-backup.service"_s});
+    QProcess::startDetached(u"systemctl"_s, on ? QStringList{u"--user"_s, u"enable"_s, u"--now"_s, u"waldrich-backup.timer"_s} : QStringList{u"--user"_s, u"disable"_s, u"--now"_s, u"waldrich-backup.timer"_s});
+    QProcess::startDetached(u"systemctl"_s, {u"--user"_s, on ? u"enable"_s : u"disable"_s, u"waldrich-backup.service"_s});
 }
 
 QString Service::Password(const QDBusUnixFileDescriptor &password)
@@ -553,7 +553,7 @@ QString Service::Password(const QDBusUnixFileDescriptor &password)
     return read(m_plan, given, true, [=](Work &work) {
         QJsonObject out = work.snapshots(false); // does it open?
         if (out["result"_L1].toString().isEmpty())
-            out["wallet"_L1] = vault->write(id, tr("Vitro Backup: password of %1").arg(name), given).problem;
+            out["wallet"_L1] = vault->write(id, tr("Waldrich Backup: password of %1").arg(name), given).problem;
         return out;
     }, [this, given](const QJsonObject &out) {
         if (!out["result"_L1].toString().isEmpty())
@@ -786,8 +786,8 @@ void Service::tell(const QString &title, const QString &text, const QString &pag
 {
     auto call = QDBusMessage::createMethodCall(Bell, BellPath, Bell, u"Notify"_s);
     const QString open = tr("Open");
-    const QVariantMap hints{{u"desktop-entry"_s, QStringLiteral(APP_ID)}, {u"urgency"_s, QVariant::fromValue(uchar(1))}, {u"category"_s, u"x-vitro.backup"_s}, {u"resident"_s, grave}};
-    call << u"Vitro Backup"_s << 0u << QStringLiteral(APP_ID) << title << text.toHtmlEscaped() << QStringList{u"default"_s, open, u"open"_s, open} << hints << (grave ? 0 : -1);
+    const QVariantMap hints{{u"desktop-entry"_s, QStringLiteral(APP_ID)}, {u"urgency"_s, QVariant::fromValue(uchar(1))}, {u"category"_s, u"x-waldrich.backup"_s}, {u"resident"_s, grave}};
+    call << u"Backup"_s << 0u << QStringLiteral(APP_ID) << title << text.toHtmlEscaped() << QStringList{u"default"_s, open, u"open"_s, open} << hints << (grave ? 0 : -1);
     auto *watch = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(call, 10000), this);
     connect(watch, &QDBusPendingCallWatcher::finished, this, [this, watch, page] {
         const QDBusPendingReply<uint> reply = *watch;

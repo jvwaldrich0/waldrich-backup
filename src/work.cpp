@@ -20,7 +20,7 @@ using namespace Qt::StringLiterals;
 
 namespace
 {
-constexpr const char *Own = "vitro-backup"; // the folder that is made where other things are too
+constexpr const char *Own = "waldrich-backup"; // the folder that is made where other things are too
 constexpr qsizetype Most = 200; // names in an answer; the counts are always whole
 
 qint64 when(const QJsonValue &time) // ms. Qt would round the nanoseconds of restic, and files are compared by this
@@ -315,7 +315,7 @@ QJsonObject Work::backup(qint64 oldFiles, qint64 oldBytes)
         return failed(u"stopped"_s);
     if (found.sources.isEmpty())
         return failed(u"nothing"_s);
-    QByteArrayList words{"backup", "--json", "--no-scan", "--one-file-system", "--tag", "vitro-backup", "--tag", "plan-" + m_plan.id.toLatin1()};
+    QByteArrayList words{"backup", "--json", "--no-scan", "--one-file-system", "--tag", "waldrich-backup", "--tag", "plan-" + m_plan.id.toLatin1()};
     const QByteArrayList without = found.patterns();
     for (const QByteArray &one : without)
         words << "--exclude" << one;
