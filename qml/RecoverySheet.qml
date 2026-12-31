@@ -7,7 +7,7 @@ Sheet {
     required property var app
     property string password
     glyph: "key"
-    cardWidth: 600
+    cardWidth: Theme.px(600)
     title: qsTr("Recovery sheet")
     subtitle: app.desk.state.target ?? ""
     onDismissed: app.rest()

@@ -53,7 +53,7 @@ Column {
         property bool on: false
         signal clicked
         width: form.width
-        height: 56
+        height: Theme.px(56)
         radius: 14
         opacity: enabled ? 1 : 0.5
         color: on ? Qt.alpha(Theme.accent, Theme.dark ? 0.22 : 0.14) : area.containsMouse ? Theme.hover : Theme.card
@@ -67,13 +67,13 @@ Column {
         Accessible.onPressAction: clicked()
         Keys.onSpacePressed: clicked()
         Keys.onReturnPressed: clicked()
-        Glyph { x: 16; anchors.verticalCenter: parent.verticalCenter; size: 22; name: choice.glyph; color: choice.on ? Theme.accent : Theme.dim }
+        Glyph { x: 16; anchors.verticalCenter: parent.verticalCenter; size: Theme.px(22); name: choice.glyph; color: choice.on ? Theme.accent : Theme.dim }
         Column {
-            x: 52
-            width: parent.width - 66
+            x: 30 + Theme.px(22)
+            width: parent.width - x - 14
             anchors.verticalCenter: parent.verticalCenter
-            Text { width: parent.width; elide: Text.ElideMiddle; text: choice.name; textFormat: Text.PlainText; color: Theme.text; font { pixelSize: 13; weight: Font.Medium } }
-            Text { visible: text !== ""; width: parent.width; elide: Text.ElideRight; text: choice.note; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: 11 }
+            Text { width: parent.width; elide: Text.ElideMiddle; text: choice.name; textFormat: Text.PlainText; color: Theme.text; font { pixelSize: Theme.px(13); weight: Font.Medium } }
+            Text { visible: text !== ""; width: parent.width; elide: Text.ElideRight; text: choice.note; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: Theme.px(11) }
         }
         MouseArea { id: area; anchors.fill: parent; hoverEnabled: true; onClicked: choice.clicked() }
     }
@@ -97,7 +97,7 @@ Column {
         visible: form.far
         Grid {
             width: parent.width
-            columns: width > 460 ? 2 : 1
+            columns: width > Theme.px(460) ? 2 : 1
             spacing: 8
             readonly property real one: (width - (columns - 1) * 8) / columns
             TextBox { id: host; width: parent.one; label: qsTr("Computer"); hint: "nas.local"; onAccepted: form.sftp() }
@@ -115,11 +115,11 @@ Column {
         Row {
             width: parent.width
             spacing: 10
-            Glyph { id: sign; size: 20; name: form.looking ? "refresh" : says.bad ? "error" : "check-circle"; color: form.looking ? Theme.dim : says.bad ? Theme.danger : Theme.good }
+            Glyph { id: sign; size: Theme.px(20); name: form.looking ? "refresh" : says.bad ? "error" : "check-circle"; color: form.looking ? Theme.dim : says.bad ? Theme.danger : Theme.good }
             Column {
-                width: parent.width - 30
+                width: parent.width - 10 - sign.width
                 spacing: 6
-                Text { width: parent.width; wrapMode: Text.WrapAtWordBoundaryOrAnywhere; textFormat: Text.PlainText; color: Theme.text; font.pixelSize: 13; text: form.looking ? qsTr("Looking…") : form.found?.result ? form.app.desk.words(form.found.result) : form.existing && !form.found?.exists ? qsTr("There are no backups there.") : form.found?.exists ? (form.existing ? qsTr("There are backups there.") : qsTr("There are backups there already. With their password they go on, and nothing of them is lost.")) : qsTr("The backups go to %1").arg(form.found?.place ?? "") }
+                Text { width: parent.width; wrapMode: Text.WrapAtWordBoundaryOrAnywhere; textFormat: Text.PlainText; color: Theme.text; font.pixelSize: Theme.px(13); text: form.looking ? qsTr("Looking…") : form.found?.result ? form.app.desk.words(form.found.result) : form.existing && !form.found?.exists ? qsTr("There are no backups there.") : form.found?.exists ? (form.existing ? qsTr("There are backups there.") : qsTr("There are backups there already. With their password they go on, and nothing of them is lost.")) : qsTr("The backups go to %1").arg(form.found?.place ?? "") }
                 Words { visible: !!form.found?.exists; wrapMode: Text.WrapAtWordBoundaryOrAnywhere; text: form.found?.place ?? "" }
                 Words { visible: !!form.found?.detail; text: form.found?.detail ?? "" }
                 Words { visible: form.good && (form.found?.free ?? 0) > 0 && !form.existing; text: qsTr("%1 are free.").arg(form.app.desk.size(form.found?.free ?? 0)) }

@@ -62,14 +62,14 @@ Column {
                 id: top
                 required property var modelData
                 width: parent.width
-                height: 26
+                height: Theme.px(26)
                 readonly property bool chosen: form.draft.excluded.includes(modelData.path)
                 readonly property bool out: modelData.left && !chosen
-                Tick { id: tick; y: 3; enabled: !top.out; on: !top.modelData.left; label: form.app.desk.last(top.modelData.path); onToggled: on => form.set("excluded", on ? form.without(form.draft.excluded, top.modelData.path) : [...form.draft.excluded, top.modelData.path]) }
-                Glyph { x: 30; y: 5; size: 16; name: top.modelData.folder ? "folder" : "description"; color: Theme.dim }
-                Text { x: 54; width: parent.width * 0.5 - 60; height: 26; verticalAlignment: Text.AlignVCenter; elide: Text.ElideMiddle; text: form.app.desk.last(top.modelData.path); textFormat: Text.PlainText; color: top.modelData.left ? Theme.dim : Theme.text; font { pixelSize: 13; strikeout: top.modelData.left } }
-                Meter { visible: !top.modelData.left; x: parent.width * 0.5; y: 11; width: parent.width * 0.5 - 90; height: 4; part: top.modelData.bytes / Math.max(1, form.survey.bytes) }
-                Text { anchors.right: parent.right; height: 26; verticalAlignment: Text.AlignVCenter; text: form.app.desk.size(top.modelData.bytes); color: Theme.dim; font { pixelSize: 12; features: ({ "tnum": 1 }) } }
+                Tick { id: tick; y: (parent.height - height) / 2; enabled: !top.out; on: !top.modelData.left; label: form.app.desk.last(top.modelData.path); onToggled: on => form.set("excluded", on ? form.without(form.draft.excluded, top.modelData.path) : [...form.draft.excluded, top.modelData.path]) }
+                Glyph { x: 10 + Theme.px(20); y: (parent.height - height) / 2; size: Theme.px(16); name: top.modelData.folder ? "folder" : "description"; color: Theme.dim }
+                Text { x: 18 + Theme.px(20) + Theme.px(16); width: parent.width * 0.5 - x - 6; height: Theme.px(26); verticalAlignment: Text.AlignVCenter; elide: Text.ElideMiddle; text: form.app.desk.last(top.modelData.path); textFormat: Text.PlainText; color: top.modelData.left ? Theme.dim : Theme.text; font { pixelSize: Theme.px(13); strikeout: top.modelData.left } }
+                Meter { visible: !top.modelData.left; x: parent.width * 0.5; y: (parent.height - height) / 2; width: parent.width * 0.5 - Theme.px(90); height: 4; part: top.modelData.bytes / Math.max(1, form.survey.bytes) }
+                Text { anchors.right: parent.right; height: Theme.px(26); verticalAlignment: Text.AlignVCenter; text: form.app.desk.size(top.modelData.bytes); color: Theme.dim; font { pixelSize: Theme.px(12); features: ({ "tnum": 1 }) } }
             }
         }
         PillButton { id: more; property bool on: false; visible: form.tops.length > 7; text: on ? qsTr("Fewer") : qsTr("All %n", "", form.tops.length); onClicked: on = !on }
@@ -92,7 +92,8 @@ Column {
         tint: Qt.alpha(Theme.warning, 0.5)
         title: qsTr("%n of these can't be read", "", form.survey.unreadableCount ?? 0)
         Words { text: qsTr("With them no backup is complete. Leave them out, or ask the administrator for the right to read them.") }
-        Row {
+        Flow {
+            width: parent.width
             spacing: 8
             PillButton { glyph: "visibility"; text: qsTr("Show them"); onClicked: form.app.list(qsTr("What can't be read"), "", form.survey.unreadable, { count: form.survey.unreadableCount, glyph: "lock" }) }
             PillButton { text: qsTr("Leave them out"); onClicked: form.set("excluded", [...form.draft.excluded, ...form.survey.unreadable.map(u => u.path)]) }

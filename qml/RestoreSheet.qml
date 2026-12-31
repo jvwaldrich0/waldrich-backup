@@ -19,7 +19,7 @@ Sheet {
     readonly property var places: open && (way !== "folder" || folder) ? [...new Set(entries.map(e => desk.into(e.path, way, target)))] : []
     readonly property bool may: way === "folder" ? folder !== "" : way === "replace" ? compared !== null && !looking : true
     glyph: "restore-page"
-    cardWidth: 540
+    cardWidth: Theme.px(540)
     title: entries.length === 1 ? qsTr("Restore “%1”").arg(entries[0].name) : qsTr("Restore %n thing(s)", "", entries.length)
     subtitle: qsTr("From the backup of %1").arg(desk.date(snapshot.time ?? 0))
     onDismissed: { turn++; app.rest(); }
@@ -96,15 +96,15 @@ Sheet {
         Accessible.checked: on
         Accessible.onPressAction: sheet.choose(value)
         Keys.onSpacePressed: sheet.choose(value)
-        Rectangle { x: 14; anchors.verticalCenter: parent.verticalCenter; width: 16; height: 16; radius: 8; color: "transparent"; border.width: option.on ? 5 : 1.5; border.color: option.on ? Theme.accent : Theme.faint }
+        Rectangle { x: 14; anchors.verticalCenter: parent.verticalCenter; width: Theme.px(16); height: width; radius: width / 2; color: "transparent"; border.width: option.on ? 5 : 1.5; border.color: option.on ? Theme.accent : Theme.faint }
         Column {
             id: words
-            x: 42
-            width: parent.width - 54
+            x: 26 + Theme.px(16)
+            width: parent.width - x - 12
             anchors.verticalCenter: parent.verticalCenter
             spacing: 2
-            Text { width: parent.width; wrapMode: Text.Wrap; text: option.name; textFormat: Text.PlainText; color: Theme.text; font { pixelSize: 13; weight: Font.Medium } }
-            Words { font.pixelSize: 11; text: option.note }
+            Text { width: parent.width; wrapMode: Text.Wrap; text: option.name; textFormat: Text.PlainText; color: Theme.text; font { pixelSize: Theme.px(13); weight: Font.Medium } }
+            Words { font.pixelSize: Theme.px(11); text: option.note }
         }
         MouseArea { id: area; anchors.fill: parent; hoverEnabled: true; onClicked: sheet.choose(option.value) }
     }
@@ -132,9 +132,9 @@ Sheet {
             y: 12
             width: parent.width - 28
             spacing: 6
-            Text { width: parent.width; wrapMode: Text.Wrap; color: Theme.text; font.pixelSize: 12; text: sheet.looking || !sheet.compared ? qsTr("Comparing with what is there now…") : sheet.compared.problem ? sheet.desk.words(sheet.compared.problem) : sheet.compared.there === 0 ? qsTr("Nothing is there now, so nothing is replaced.") : sheet.compared.changedCount + sheet.compared.freshCount + sheet.compared.gone === 0 ? qsTr("What is there is the same as in the backup.") : [sheet.compared.changedCount ? qsTr("%n file(s) go back to an older state.", "", sheet.compared.changedCount) : "", sheet.compared.freshCount ? qsTr("%n file(s) aren't in the backup and will only be in the replaced folder.", "", sheet.compared.freshCount) : "", sheet.compared.gone ? qsTr("%n deleted file(s) come back.", "", sheet.compared.gone) : ""].filter(t => t).join(" ") }
-            Repeater { model: sheet.compared ? [...sheet.compared.changed, ...sheet.compared.fresh].slice(0, 8) : []; Text { required property string modelData; width: says.width; elide: Text.ElideMiddle; text: modelData; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: 11 } }
-            Words { visible: text !== ""; text: { const n = sheet.compared ? sheet.compared.changedCount + sheet.compared.freshCount - Math.min(8, sheet.compared.changed.length + sheet.compared.fresh.length) : 0; return n > 0 ? qsTr("And %n more.", "", n) : ""; } font.pixelSize: 11 }
+            Text { width: parent.width; wrapMode: Text.Wrap; color: Theme.text; font.pixelSize: Theme.px(12); text: sheet.looking || !sheet.compared ? qsTr("Comparing with what is there now…") : sheet.compared.problem ? sheet.desk.words(sheet.compared.problem) : sheet.compared.there === 0 ? qsTr("Nothing is there now, so nothing is replaced.") : sheet.compared.changedCount + sheet.compared.freshCount + sheet.compared.gone === 0 ? qsTr("What is there is the same as in the backup.") : [sheet.compared.changedCount ? qsTr("%n file(s) go back to an older state.", "", sheet.compared.changedCount) : "", sheet.compared.freshCount ? qsTr("%n file(s) aren't in the backup and will only be in the replaced folder.", "", sheet.compared.freshCount) : "", sheet.compared.gone ? qsTr("%n deleted file(s) come back.", "", sheet.compared.gone) : ""].filter(t => t).join(" ") }
+            Repeater { model: sheet.compared ? [...sheet.compared.changed, ...sheet.compared.fresh].slice(0, 8) : []; Text { required property string modelData; width: says.width; elide: Text.ElideMiddle; text: modelData; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: Theme.px(11) } }
+            Words { visible: text !== ""; text: { const n = sheet.compared ? sheet.compared.changedCount + sheet.compared.freshCount - Math.min(8, sheet.compared.changed.length + sheet.compared.fresh.length) : 0; return n > 0 ? qsTr("And %n more.", "", n) : ""; } font.pixelSize: Theme.px(11) }
         }
     }
     buttons: [

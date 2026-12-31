@@ -103,10 +103,10 @@ Cloud services (restic knows some of them, so its commands can be used), several
 
 ## Install
 
-You need Qt 6.9 or later, KWindowSystem 6, libsecret, restic, CMake and a C++20 compiler. On Arch Linux:
+You need Qt 6.9 or later, KConfig 6, KWindowSystem 6, libsecret, restic, CMake and a C++20 compiler. On Arch Linux:
 
 ```sh
-sudo pacman -S --needed base-devel git cmake qt6-declarative qt6-svg qt6-tools kwindowsystem libsecret restic
+sudo pacman -S --needed base-devel git cmake qt6-declarative qt6-svg qt6-tools kconfig kwindowsystem libsecret restic
 git clone https://github.com/jvwaldrich0/waldrich-backup
 cd waldrich-backup
 ./install.sh

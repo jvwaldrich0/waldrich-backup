@@ -25,7 +25,7 @@ Column {
             radius: 12
             color: Theme.field
             border.color: Theme.line
-            TextEdit { id: word; x: 14; y: 13; width: parent.width - 28; readOnly: true; selectByMouse: true; horizontalAlignment: Text.AlignHCenter; wrapMode: Text.WrapAnywhere; text: recovery.hidden ? recovery.password.replace(/[^-]/g, "•") : recovery.password; textFormat: TextEdit.PlainText; color: Theme.text; selectionColor: Qt.alpha(Theme.accent, 0.5); font { family: "monospace"; pixelSize: recovery.width > 560 ? 19 : 16; weight: Font.DemiBold } Accessible.name: qsTr("Password") }
+            TextEdit { id: word; x: 14; y: 13; width: parent.width - 28; readOnly: true; selectByMouse: true; horizontalAlignment: Text.AlignHCenter; wrapMode: Text.WrapAnywhere; text: recovery.hidden ? recovery.password.replace(/[^-]/g, "•") : recovery.password; textFormat: TextEdit.PlainText; color: Theme.text; selectionColor: Qt.alpha(Theme.accent, 0.5); font { family: "monospace"; pixelSize: Theme.px(recovery.width > Theme.px(560) ? 19 : 16); weight: Font.DemiBold } Accessible.name: qsTr("Password") }
         }
         Words { text: qsTr("Put it on paper or on another device. The sheet also says where the backups are and how to open them without this program.") }
         Flow {
@@ -44,6 +44,6 @@ Column {
         visible: recovery.asks && recovery.taken
         title: qsTr("Do you have it?")
         Words { text: qsTr("Type the second and the fifth group of the password, from the paper or the other device.") }
-        TextBox { id: second; width: parent.width; fixed: true; atRight: false; room: 30; hint: "·····-·····"; onAccepted: if (recovery.kept) recovery.done(); Glyph { visible: recovery.kept; anchors { right: parent.right; rightMargin: 12; verticalCenter: parent.verticalCenter } size: 18; name: "check-circle"; color: Theme.good } }
+        TextBox { id: second; width: parent.width; fixed: true; atRight: false; room: 12 + Theme.px(18); hint: "·····-·····"; onAccepted: if (recovery.kept) recovery.done(); Glyph { visible: recovery.kept; anchors { right: parent.right; rightMargin: 12; verticalCenter: parent.verticalCenter } size: Theme.px(18); name: "check-circle"; color: Theme.good } }
     }
 }

@@ -33,23 +33,23 @@ Page {
                 width: parent.width
                 spacing: 16
                 Rectangle {
-                    width: 54
-                    height: 54
+                    width: Theme.px(54)
+                    height: width
                     radius: 18
                     color: Qt.alpha(parent.parent.parent.tint, 0.22)
-                    Glyph { anchors.centerIn: parent; size: 30; name: page.working ? "sync" : page.word || page.state_.lost ? "error" : !page.fine ? "warning" : page.state_.good ? "verified" : "shield"; color: parent.parent.parent.parent.tint; RotationAnimation on rotation { running: page.working && page.app.awake && Theme.pace > 0; loops: Animation.Infinite; from: 360; to: 0; duration: 2400; onStopped: parent.rotation = 0 } }
+                    Glyph { anchors.centerIn: parent; size: Theme.px(30); name: page.working ? "sync" : page.word || page.state_.lost ? "error" : !page.fine ? "warning" : page.state_.good ? "verified" : "shield"; color: parent.parent.parent.parent.tint; RotationAnimation on rotation { running: page.working && page.app.awake && Theme.pace > 0; loops: Animation.Infinite; from: 360; to: 0; duration: 2400; onStopped: parent.rotation = 0 } }
                 }
                 Column {
-                    width: parent.width - 70
+                    width: parent.width - 16 - Theme.px(54)
                     anchors.verticalCenter: parent.verticalCenter
                     spacing: 3
-                    Text { width: parent.width; wrapMode: Text.Wrap; textFormat: Text.PlainText; color: Theme.text; font { pixelSize: 20; weight: Font.DemiBold } text: page.working ? ({ backup: qsTr("Backing up"), check: qsTr("Checking the backups"), repair: qsTr("Repairing the backups"), clean: qsTr("Taking old backups away"), restore: qsTr("Restoring"), unlock: qsTr("One moment…") })[page.state_.job.kind] : page.word ? (page.word === "partial" ? qsTr("The last backup is incomplete") : page.word === "damaged" ? qsTr("The backups are damaged") : qsTr("The last backup failed")) : page.state_.lost ? qsTr("Something was lost in the backups") : page.state_.shrunk ? qsTr("The last backup is much smaller") : page.state_.late ? qsTr("There is no recent backup") : page.state_.good ? qsTr("Your files are safe") : qsTr("No backup yet") }
-                    Words { font.pixelSize: 13; text: page.working ? page.phase() + (page.state_.job.total ? "  ·  " + qsTr("%1 of %2").arg(page.desk.size(page.state_.job.bytes ?? 0)).arg(page.desk.size(page.state_.job.total)) : "") : page.word ? page.desk.words(page.word) : page.state_.lost ? qsTr("Some old versions were damaged and couldn't be made anew. What is on this computer now is stored completely.") : page.state_.shrunk ? qsTr("It has %1, the one before had %2. Were these files deleted on purpose? Until you say so, no old backup goes.").arg(page.desk.size(page.last.bytes ?? 0)).arg(page.desk.size(page.state_.goodBytes ?? 0)) : page.state_.good ? qsTr("The last complete backup was made %1.").arg(page.desk.ago(page.state_.good)) : qsTr("The first one takes the longest. After it only what changed is copied.") }
-                    Words { visible: !page.working && !!page.word && !!page.state_.problem?.detail; text: page.state_.problem?.detail ?? ""; maximumLineCount: 3; elide: Text.ElideRight; font.pixelSize: 11 }
+                    Text { width: parent.width; wrapMode: Text.Wrap; textFormat: Text.PlainText; color: Theme.text; font { pixelSize: Theme.px(20); weight: Font.DemiBold } text: page.working ? ({ backup: qsTr("Backing up"), check: qsTr("Checking the backups"), repair: qsTr("Repairing the backups"), clean: qsTr("Taking old backups away"), restore: qsTr("Restoring"), unlock: qsTr("One moment…") })[page.state_.job.kind] : page.word ? (page.word === "partial" ? qsTr("The last backup is incomplete") : page.word === "damaged" ? qsTr("The backups are damaged") : qsTr("The last backup failed")) : page.state_.lost ? qsTr("Something was lost in the backups") : page.state_.shrunk ? qsTr("The last backup is much smaller") : page.state_.late ? qsTr("There is no recent backup") : page.state_.good ? qsTr("Your files are safe") : qsTr("No backup yet") }
+                    Words { font.pixelSize: Theme.px(13); text: page.working ? page.phase() + (page.state_.job.total ? "  ·  " + qsTr("%1 of %2").arg(page.desk.size(page.state_.job.bytes ?? 0)).arg(page.desk.size(page.state_.job.total)) : "") : page.word ? page.desk.words(page.word) : page.state_.lost ? qsTr("Some old versions were damaged and couldn't be made anew. What is on this computer now is stored completely.") : page.state_.shrunk ? qsTr("It has %1, the one before had %2. Were these files deleted on purpose? Until you say so, no old backup goes.").arg(page.desk.size(page.last.bytes ?? 0)).arg(page.desk.size(page.state_.goodBytes ?? 0)) : page.state_.good ? qsTr("The last complete backup was made %1.").arg(page.desk.ago(page.state_.good)) : qsTr("The first one takes the longest. After it only what changed is copied.") }
+                    Words { visible: !page.working && !!page.word && !!page.state_.problem?.detail; text: page.state_.problem?.detail ?? ""; maximumLineCount: 3; elide: Text.ElideRight; font.pixelSize: Theme.px(11) }
                 }
             }
             Meter { visible: page.working && (page.state_.percent ?? -1) >= 0; width: parent.width; part: (page.state_.percent ?? 0) / 100 }
-            Text { visible: page.working && page.state_.job?.phase === "copying" && text !== ""; width: parent.width; elide: Text.ElideMiddle; text: page.state_.job?.item ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: 11 }
+            Text { visible: page.working && page.state_.job?.phase === "copying" && text !== ""; width: parent.width; elide: Text.ElideMiddle; text: page.state_.job?.item ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: Theme.px(11) }
             Flow {
                 width: parent.width
                 spacing: 8
@@ -68,7 +68,7 @@ Page {
             id: days
             width: parent.width
             spacing: 4
-            readonly property int count: width > 480 ? 30 : 15
+            readonly property int count: width > Theme.px(480) ? 30 : 15
             readonly property var by: {
                 const out = {};
                 for (const s of page.snapshots) {
@@ -89,8 +89,8 @@ Page {
                     readonly property var date: { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - (days.count - 1 - index)); return d; }
                     readonly property var one: days.by[date.getTime()]
                     width: (days.width - (days.count - 1) * 4) / days.count
-                    height: 52
-                    Rectangle { anchors.bottom: parent.bottom; width: parent.width; radius: 3; height: day.one ? 10 + 42 * Math.sqrt(day.one.added / days.most) : 5; color: !day.one ? Theme.track : day.one.whole ? Theme.accent : Theme.warning }
+                    height: Theme.px(52)
+                    Rectangle { anchors.bottom: parent.bottom; width: parent.width; radius: 3; height: day.one ? parent.height * (10 + 42 * Math.sqrt(day.one.added / days.most)) / 52 : 5; color: !day.one ? Theme.track : day.one.whole ? Theme.accent : Theme.warning }
                     HoverHandler { id: over }
                     Tip { shown: over.hovered; above: true; text: page.desk.date(day.date.getTime(), false) + (day.one ? ": " + qsTr("%n backup(s)", "", day.one.count) + ", +" + page.desk.size(day.one.added) : "") }
                 }
@@ -98,14 +98,14 @@ Page {
         }
         Item {
             width: parent.width
-            height: 30
+            height: Theme.px(30)
             Words { anchors.verticalCenter: parent.verticalCenter; width: parent.width - browse.width - 12; text: qsTr("The oldest is of %1.").arg(page.desk.date(page.snapshots[page.snapshots.length - 1]?.time ?? 0, false)) }
             PillButton { id: browse; anchors.right: parent.right; glyph: "history"; text: qsTr("Look inside"); onClicked: page.app.go("restore") }
         }
     }
     Grid {
         width: parent.width
-        columns: width > 560 ? 2 : 1
+        columns: width > Theme.px(560) ? 2 : 1
         spacing: 12
         readonly property real one: (width - (columns - 1) * 12) / columns
         Card {

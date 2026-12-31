@@ -44,22 +44,22 @@ Item {
                 required property string modelData
                 required property int index
                 spacing: 6
-                Rectangle { visible: mark.index > 0; width: setup.width > 560 ? 26 : 8; height: 1; anchors.verticalCenter: parent.verticalCenter; color: Theme.line }
+                Rectangle { visible: mark.index > 0; width: setup.width > Theme.px(560) ? 26 : 8; height: 1; anchors.verticalCenter: parent.verticalCenter; color: Theme.line }
                 Rectangle {
-                    width: 22
-                    height: 22
-                    radius: 11
+                    width: Theme.px(22)
+                    height: width
+                    radius: width / 2
                     color: mark.index <= setup.step ? Theme.accent : Theme.action
-                    Text { anchors.centerIn: parent; visible: mark.index >= setup.step; text: mark.index + 1; color: mark.index === setup.step ? "#ffffff" : Theme.dim; font { pixelSize: 11; weight: Font.DemiBold } }
-                    Glyph { anchors.centerIn: parent; visible: mark.index < setup.step; size: 14; name: "check"; color: "#ffffff" }
+                    Text { anchors.centerIn: parent; visible: mark.index >= setup.step; text: mark.index + 1; color: mark.index === setup.step ? Theme.accentText : Theme.dim; font { pixelSize: Theme.px(11); weight: Font.DemiBold } }
+                    Glyph { anchors.centerIn: parent; visible: mark.index < setup.step; size: Theme.px(14); name: "check"; color: Theme.accentText }
                 }
-                Text { visible: setup.width > 440 || mark.index === setup.step; anchors.verticalCenter: parent.verticalCenter; text: mark.modelData; color: mark.index === setup.step ? Theme.text : Theme.dim; font { pixelSize: 12; weight: mark.index === setup.step ? Font.DemiBold : Font.Normal } }
+                Text { visible: setup.width > Theme.px(440) || mark.index === setup.step; anchors.verticalCenter: parent.verticalCenter; text: mark.modelData; color: mark.index === setup.step ? Theme.text : Theme.dim; font { pixelSize: Theme.px(12); weight: mark.index === setup.step ? Font.DemiBold : Font.Normal } }
             }
         }
     }
     QtObject { id: pages; function itemAt(i) { return [first, second, third, fourth][i]; } }
-    component Step: Page { anchors { fill: parent; topMargin: 36; bottomMargin: 52 } }
-    component Title: Text { width: parent.width; wrapMode: Text.Wrap; color: Theme.text; font { pixelSize: 20; weight: Font.DemiBold } }
+    component Step: Page { anchors { fill: parent; topMargin: 14 + Theme.px(22); bottomMargin: 8 + Theme.px(44) } }
+    component Title: Text { width: parent.width; wrapMode: Text.Wrap; color: Theme.text; font { pixelSize: Theme.px(20); weight: Font.DemiBold } }
     Step {
         id: first
         visible: setup.step === 0
@@ -86,13 +86,13 @@ Item {
         Card {
             visible: setup.existing
             Words { text: qsTr("It is on the recovery sheet. From now on the wallet of this computer keeps it too.") }
-            TextBox { id: typed; width: parent.width; fixed: true; secret: !look.active; room: 30; hint: qsTr("Password"); onAccepted: setup.next(); GlyphButton { id: look; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } glyph: "visibility"; label: qsTr("Show it"); onClicked: active = !active } }
+            TextBox { id: typed; width: parent.width; fixed: true; secret: !look.active; room: 2 + Theme.px(28); hint: qsTr("Password"); onAccepted: setup.next(); GlyphButton { id: look; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } glyph: "visibility"; label: qsTr("Show it"); onClicked: active = !active } }
         }
         Recovery { id: recovery; visible: !setup.existing; width: parent.width; app: setup.app; target: place.target ?? ({}); password: setup.password; onDone: setup.next() }
     }
     Item {
         anchors { left: parent.left; right: parent.right; bottom: parent.bottom }
-        height: 44
+        height: Theme.px(44)
         PillButton { anchors { left: parent.left; leftMargin: 4; verticalCenter: parent.verticalCenter } enabled: !setup.working; text: qsTr("Back"); onClicked: setup.back() }
         PillButton { anchors { right: parent.right; rightMargin: 4; verticalCenter: parent.verticalCenter } primary: true; enabled: setup.may; text: setup.step < 3 ? qsTr("Next") : setup.working ? qsTr("One moment…") : qsTr("Make the first backup"); onClicked: setup.next() }
     }
