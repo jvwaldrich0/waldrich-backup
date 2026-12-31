@@ -51,7 +51,7 @@ Sheet {
                 Text { width: parent.width; elide: Text.ElideMiddle; text: row.modelData.name; textFormat: Text.PlainText; color: Theme.text; font.pixelSize: Theme.px(12) }
                 Text { visible: text !== ""; width: parent.width; elide: Text.ElideRight; text: row.modelData.note ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: Theme.px(11) }
             }
-            Text { id: at; anchors { right: parent.right; rightMargin: 10; verticalCenter: parent.verticalCenter } text: row.modelData.at ?? ""; textFormat: Text.PlainText; color: Theme.dim; font { pixelSize: Theme.px(11); features: ({ "tnum": 1 }) } }
+            Text { id: at; anchors { right: button.visible ? button.left : parent.right; rightMargin: button.visible ? 8 : 10; verticalCenter: parent.verticalCenter } text: row.modelData.at ?? ""; textFormat: Text.PlainText; color: Theme.dim; font { pixelSize: Theme.px(11); features: ({ "tnum": 1 }) } }
             Chip { id: button; visible: sheet.action !== ""; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } implicitHeight: Theme.px(24); text: sheet.action; onClicked: { sheet.run(row.modelData); sheet.rows = sheet.rows.filter((r, i) => i !== row.index); if (!sheet.rows.length) sheet.dismiss(); } }
         }
         Thumb { list: view }
