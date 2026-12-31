@@ -26,33 +26,37 @@ Sheet {
         open = true;
     }
     Words { visible: text !== ""; text: sheet.text }
-    ListView {
-        id: view
+    Item { // the bar needs room of its own: a column would give it a place below
         width: parent.width
-        height: Math.min(contentHeight, Math.max(Theme.px(120), sheet.height - Theme.px(260)))
-        model: sheet.rows
-        clip: true
-        spacing: 2
-        boundsBehavior: Flickable.StopAtBounds
-        reuseItems: true
-        delegate: Rectangle {
-            id: row
-            required property var modelData
-            required property int index
-            width: view.width - 8
-            height: words.height + 12
-            radius: 9
-            color: Theme.row
-            Column {
-                id: words
-                x: 10
-                width: parent.width - 20 - (button.visible ? button.width + 8 : 0) - (at.text ? at.width + 8 : 0)
-                anchors.verticalCenter: parent.verticalCenter
-                Text { width: parent.width; elide: Text.ElideMiddle; text: row.modelData.name; textFormat: Text.PlainText; color: Theme.text; font.pixelSize: Theme.px(12) }
-                Text { visible: text !== ""; width: parent.width; elide: Text.ElideRight; text: row.modelData.note ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: Theme.px(11) }
+        height: view.height
+        ListView {
+            id: view
+            width: parent.width
+            height: Math.min(contentHeight, Math.max(Theme.px(120), sheet.height - Theme.px(260)))
+            model: sheet.rows
+            clip: true
+            spacing: 2
+            boundsBehavior: Flickable.StopAtBounds
+            reuseItems: true
+            delegate: Rectangle {
+                id: row
+                required property var modelData
+                required property int index
+                width: view.width - 8
+                height: words.height + 12
+                radius: 9
+                color: Theme.row
+                Column {
+                    id: words
+                    x: 10
+                    width: parent.width - 20 - (button.visible ? button.width + 8 : 0) - (at.text ? at.width + 8 : 0)
+                    anchors.verticalCenter: parent.verticalCenter
+                    Text { width: parent.width; elide: Text.ElideMiddle; text: row.modelData.name; textFormat: Text.PlainText; color: Theme.text; font.pixelSize: Theme.px(12) }
+                    Text { visible: text !== ""; width: parent.width; elide: Text.ElideRight; text: row.modelData.note ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: Theme.px(11) }
+                }
+                Text { id: at; anchors { right: button.visible ? button.left : parent.right; rightMargin: button.visible ? 8 : 10; verticalCenter: parent.verticalCenter } text: row.modelData.at ?? ""; textFormat: Text.PlainText; color: Theme.dim; font { pixelSize: Theme.px(11); features: ({ "tnum": 1 }) } }
+                Chip { id: button; visible: sheet.action !== ""; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } implicitHeight: Theme.px(24); text: sheet.action; onClicked: { sheet.run(row.modelData); sheet.rows = sheet.rows.filter((r, i) => i !== row.index); if (!sheet.rows.length) sheet.dismiss(); } }
             }
-            Text { id: at; anchors { right: button.visible ? button.left : parent.right; rightMargin: button.visible ? 8 : 10; verticalCenter: parent.verticalCenter } text: row.modelData.at ?? ""; textFormat: Text.PlainText; color: Theme.dim; font { pixelSize: Theme.px(11); features: ({ "tnum": 1 }) } }
-            Chip { id: button; visible: sheet.action !== ""; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } implicitHeight: Theme.px(24); text: sheet.action; onClicked: { sheet.run(row.modelData); sheet.rows = sheet.rows.filter((r, i) => i !== row.index); if (!sheet.rows.length) sheet.dismiss(); } }
         }
         Thumb { list: view }
     }
