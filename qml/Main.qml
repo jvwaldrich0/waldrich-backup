@@ -11,8 +11,8 @@ Window {
     readonly property var pages: ({ welcome: qsTr("Welcome"), setup: qsTr("Set up backups"), overview: qsTr("Overview"), restore: qsTr("Restore"), settings: qsTr("Settings") })
     readonly property bool awake: visibility !== Window.Minimized && visibility !== Window.Hidden
     readonly property bool filled: visibility === Window.Maximized || visibility === Window.FullScreen
-    readonly property bool compact: width < 760 // the side comes over it
-    readonly property int sideWidth: compact ? 0 : 200
+    readonly property bool compact: width < Theme.px(760) // the side comes over it
+    readonly property int sideWidth: compact ? 0 : Theme.px(200)
     readonly property bool sheetOpen: [question, picker, drawer, lister, wishes, outcome, opener, word, recovery].some(s => s.open)
 
     flags: Qt.Window | Qt.FramelessWindowHint
@@ -20,8 +20,8 @@ Window {
     title: (pages[page] ?? "") + " — Backup"
     width: 980
     height: 720
-    minimumWidth: 340
-    minimumHeight: 480
+    minimumWidth: Math.max(340, Theme.px(340))
+    minimumHeight: Math.max(480, Math.min(Theme.px(480), Screen.desktopAvailableHeight * 0.9))
     visible: true
     onActiveChanged: if (active) desk.refresh() // disks come and go
 
@@ -90,7 +90,7 @@ Window {
         sourceComponent: FileDialog { property var done; title: qsTr("Save the recovery sheet"); fileMode: FileDialog.SaveFile; defaultSuffix: "pdf"; nameFilters: ["PDF (*.pdf)"]; onAccepted: done(selectedFile) }
     }
 
-    Component.onCompleted: { Theme.pace = desk.pace; start(); }
+    Component.onCompleted: start()
     function start() { if (desk.ready && (!page || (page === "overview" || page === "settings") && !made || page === "welcome" && made)) go(made ? "overview" : "welcome"); }
     Connections { target: window.desk; function onStateChanged() { window.start(); } }
     Frame { id: frame; window: window; radius: 12 }
@@ -128,7 +128,7 @@ Window {
                 window.startSystemMove();
         }
         onDoubleClicked: mouse => {
-            if (mouse.y < 48)
+            if (mouse.y < 18 + Theme.px(30))
                 window.filled ? window.showNormal() : window.showMaximized();
         }
     }
@@ -136,7 +136,7 @@ Window {
         id: beside
         active: !window.compact
         enabled: !window.sheetOpen // or Tab would leave the sheet
-        anchors { left: parent.left; leftMargin: 10; top: parent.top; topMargin: 50; bottom: parent.bottom; bottomMargin: 12 }
+        anchors { left: parent.left; leftMargin: 10; top: parent.top; topMargin: 36 + Theme.px(14); bottom: parent.bottom; bottomMargin: 12 }
         width: window.sideWidth - 20
         sourceComponent: Side { app: window }
     }
@@ -145,7 +145,7 @@ Window {
         id: main
         enabled: !window.sheetOpen
         anchors { fill: parent; leftMargin: window.sideWidth + (window.compact ? 10 : 14); rightMargin: window.compact ? 10 : 12; topMargin: 12; bottomMargin: 10 }
-        Text { x: window.compact ? 78 : 4; width: tools.x - x - 8; height: 30; verticalAlignment: Text.AlignVCenter; elide: Text.ElideRight; text: window.pages[window.page] ?? ""; color: Theme.text; font { pixelSize: window.compact ? 14 : 16; weight: Font.DemiBold } }
+        Text { x: window.compact ? 78 : 4; width: tools.x - x - 8; height: Theme.px(30); verticalAlignment: Text.AlignVCenter; elide: Text.ElideRight; text: window.pages[window.page] ?? ""; color: Theme.text; font { pixelSize: Theme.px(window.compact ? 14 : 16); weight: Font.DemiBold } }
         Row {
             id: tools
             anchors.right: parent.right
@@ -156,13 +156,13 @@ Window {
         Item {
             id: views
             readonly property Item current: window.page === "restore" ? restoring.item : window.page === "setup" ? setting.item : window.page === "settings" ? preferences.item : window.page === "overview" ? overview : welcome
-            anchors { fill: parent; topMargin: 42 }
+            anchors { fill: parent; topMargin: 12 + Theme.px(30) }
             Column { // the service doesn't answer
                 visible: !window.desk.ready && window.desk.trouble !== ""
                 anchors.centerIn: parent
-                width: Math.min(420, parent.width)
+                width: Math.min(Theme.px(420), parent.width)
                 spacing: 12
-                Glyph { anchors.horizontalCenter: parent.horizontalCenter; size: 42; name: "error"; color: Theme.faint }
+                Glyph { anchors.horizontalCenter: parent.horizontalCenter; size: Theme.px(42); name: "error"; color: Theme.faint }
                 Words { horizontalAlignment: Text.AlignHCenter; text: qsTr("The service that makes the backups doesn't start.") + "\n" + window.desk.trouble }
             }
             WelcomePage { id: welcome; app: window; anchors.fill: parent; visible: window.page === "welcome" }
@@ -172,7 +172,7 @@ Window {
             Loader { id: preferences; anchors.fill: parent; active: window.page === "settings"; sourceComponent: SettingsPage { app: window } }
         }
     }
-    WindowButtons { x: 18; y: 17.5; window: window }
+    WindowButtons { x: 18; y: 2.5 + Theme.px(15); window: window }
 
     Item { // the side over a narrow window
         id: drawer
@@ -190,7 +190,7 @@ Window {
         Rectangle {
             x: parent.width - width * drawer.shown - 8
             y: 8
-            width: 240
+            width: Math.min(parent.width - 16, Theme.px(240))
             height: parent.height - 16
             radius: 16
             opacity: drawer.shown

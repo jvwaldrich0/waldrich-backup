@@ -17,7 +17,6 @@ class Desk : public QObject
     Q_PROPERTY(QVariantMap plan READ plan NOTIFY planChanged) // with "disks", "home" and "snapshots"
     Q_PROPERTY(bool ready READ ready NOTIFY stateChanged) // the service has answered
     Q_PROPERTY(QString trouble READ trouble NOTIFY stateChanged) // why it didn't
-    Q_PROPERTY(qreal pace READ pace CONSTANT)
 
 public:
     explicit Desk(QObject *parent = nullptr);
@@ -25,7 +24,6 @@ public:
     QVariantMap plan() const { return m_plan; }
     bool ready() const { return !m_state.isEmpty(); }
     QString trouble() const { return m_trouble; }
-    qreal pace() const;
 
     Q_INVOKABLE void refresh(); // disks come and go
     Q_INVOKABLE void tell(const QString &method, const QVariantList &arguments = {}); // to the service, without an answer

@@ -7,7 +7,7 @@ Sheet {
     required property var app
     property bool working: false
     glyph: "restore-page"
-    cardWidth: 560
+    cardWidth: Theme.px(560)
     title: qsTr("Restore from backups that exist")
     subtitle: qsTr("The place and the password are on the recovery sheet")
     onDismissed: app.rest()
@@ -26,7 +26,7 @@ Sheet {
         });
     }
     PlaceForm { id: place; width: parent.width; app: sheet.app; existing: true }
-    TextBox { id: word; width: parent.width; fixed: true; atRight: false; secret: !look.active; room: 30; hint: qsTr("Password"); onAccepted: sheet.go(); GlyphButton { id: look; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } glyph: "visibility"; label: qsTr("Show it"); onClicked: active = !active } }
+    TextBox { id: word; width: parent.width; fixed: true; atRight: false; secret: !look.active; room: 2 + Theme.px(28); hint: qsTr("Password"); onAccepted: sheet.go(); GlyphButton { id: look; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } glyph: "visibility"; label: qsTr("Show it"); onClicked: active = !active } }
     buttons: [
         PillButton { primary: true; enabled: place.good && word.text !== "" && !sheet.working; text: sheet.working ? qsTr("One moment…") : qsTr("Open"); onClicked: sheet.go() },
         PillButton { text: qsTr("Cancel"); onClicked: sheet.dismiss() }

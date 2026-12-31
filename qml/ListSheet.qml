@@ -12,7 +12,7 @@ Sheet {
     property var run: null
     z: 30
     light: true
-    cardWidth: 620
+    cardWidth: Theme.px(620)
     onDismissed: app.rest()
     onAccepted: dismiss()
     function list(title, text, rows, options) {
@@ -29,7 +29,7 @@ Sheet {
     ListView {
         id: view
         width: parent.width
-        height: Math.min(contentHeight, Math.max(120, sheet.height - 260))
+        height: Math.min(contentHeight, Math.max(Theme.px(120), sheet.height - Theme.px(260)))
         model: sheet.rows
         clip: true
         spacing: 2
@@ -48,11 +48,11 @@ Sheet {
                 x: 10
                 width: parent.width - 20 - (button.visible ? button.width + 8 : 0) - (at.text ? at.width + 8 : 0)
                 anchors.verticalCenter: parent.verticalCenter
-                Text { width: parent.width; elide: Text.ElideMiddle; text: row.modelData.name; textFormat: Text.PlainText; color: Theme.text; font.pixelSize: 12 }
-                Text { visible: text !== ""; width: parent.width; elide: Text.ElideRight; text: row.modelData.note ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: 11 }
+                Text { width: parent.width; elide: Text.ElideMiddle; text: row.modelData.name; textFormat: Text.PlainText; color: Theme.text; font.pixelSize: Theme.px(12) }
+                Text { visible: text !== ""; width: parent.width; elide: Text.ElideRight; text: row.modelData.note ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: Theme.px(11) }
             }
-            Text { id: at; anchors { right: parent.right; rightMargin: 10; verticalCenter: parent.verticalCenter } text: row.modelData.at ?? ""; textFormat: Text.PlainText; color: Theme.dim; font { pixelSize: 11; features: ({ "tnum": 1 }) } }
-            Chip { id: button; visible: sheet.action !== ""; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } implicitHeight: 24; text: sheet.action; onClicked: { sheet.run(row.modelData); sheet.rows = sheet.rows.filter((r, i) => i !== row.index); if (!sheet.rows.length) sheet.dismiss(); } }
+            Text { id: at; anchors { right: parent.right; rightMargin: 10; verticalCenter: parent.verticalCenter } text: row.modelData.at ?? ""; textFormat: Text.PlainText; color: Theme.dim; font { pixelSize: Theme.px(11); features: ({ "tnum": 1 }) } }
+            Chip { id: button; visible: sheet.action !== ""; anchors { right: parent.right; rightMargin: 6; verticalCenter: parent.verticalCenter } implicitHeight: Theme.px(24); text: sheet.action; onClicked: { sheet.run(row.modelData); sheet.rows = sheet.rows.filter((r, i) => i !== row.index); if (!sheet.rows.length) sheet.dismiss(); } }
         }
         Thumb { list: view }
     }

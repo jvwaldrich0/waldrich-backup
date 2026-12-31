@@ -17,7 +17,7 @@ Sheet {
     subtitle: failed || !news ? "" : qsTr("%1 in %n file(s)", "", news.files ?? 0).arg(desk.size(news.bytes ?? 0))
     onDismissed: { desk.tell("Seen"); app.rest(); }
     onAccepted: dismiss()
-    Words { visible: sheet.failed; text: sheet.desk.words(sheet.news?.result ?? "") + (sheet.news?.detail ? "\n" + sheet.news.detail : ""); font.pixelSize: 13 }
+    Words { visible: sheet.failed; text: sheet.desk.words(sheet.news?.result ?? "") + (sheet.news?.detail ? "\n" + sheet.news.detail : ""); font.pixelSize: Theme.px(13) }
     Repeater {
         model: sheet.places.slice(0, 6)
         Line { required property string modelData; text: sheet.desk.last(modelData); note: sheet.desk.name(sheet.desk.above(modelData)); Chip { glyph: "open-in-new"; text: qsTr("Show it"); onClicked: sheet.desk.show(parent.parent.modelData) } }

@@ -13,7 +13,7 @@ Item {
         property string page
         readonly property bool on: side.app.page === page
         width: side.width
-        height: 34
+        height: Theme.px(34)
         radius: 10
         color: on ? Qt.alpha(Theme.accent, Theme.dark ? 0.26 : 0.18) : area.containsMouse ? Theme.hover : "transparent"
         border.width: activeFocus ? 2 : 0
@@ -25,8 +25,8 @@ Item {
         Accessible.onPressAction: side.app.go(page)
         Keys.onSpacePressed: side.app.go(page)
         Keys.onReturnPressed: side.app.go(page)
-        Glyph { x: 9; y: 9; size: 16; name: row.glyph; color: row.on ? Theme.accent : Theme.dim }
-        Text { x: 34; width: parent.width - 44; height: 34; verticalAlignment: Text.AlignVCenter; elide: Text.ElideRight; text: row.name; color: Theme.text; font.pixelSize: 13 }
+        Glyph { x: 9; y: (parent.height - height) / 2; size: Theme.px(16); name: row.glyph; color: row.on ? Theme.accent : Theme.dim }
+        Text { x: 18 + Theme.px(16); width: parent.width - x - 10; height: Theme.px(34); verticalAlignment: Text.AlignVCenter; elide: Text.ElideRight; text: row.name; color: Theme.text; font.pixelSize: Theme.px(13) }
         MouseArea { id: area; anchors.fill: parent; hoverEnabled: true; onClicked: side.app.go(row.page) }
     }
     Column {
@@ -54,10 +54,10 @@ Item {
             Row {
                 spacing: 7
                 Rectangle { width: 8; height: 8; radius: 4; anchors.verticalCenter: parent.verticalCenter; color: side.state_.say ? Theme.warning : side.state_.good ? Theme.good : Theme.faint }
-                Text { width: now.width - 15; elide: Text.ElideRight; text: side.state_.job?.kind ? qsTr("Working…") : side.state_.good ? side.app.desk.ago(side.state_.good) : qsTr("No backup yet"); color: Theme.text; font { pixelSize: 12; weight: Font.Medium } }
+                Text { width: now.width - 15; elide: Text.ElideRight; text: side.state_.job?.kind ? qsTr("Working…") : side.state_.good ? side.app.desk.ago(side.state_.good) : qsTr("No backup yet"); color: Theme.text; font { pixelSize: Theme.px(12); weight: Font.Medium } }
             }
             Meter { visible: (side.state_.percent ?? -1) >= 0; width: parent.width; height: 4; part: (side.state_.percent ?? 0) / 100 }
-            Text { width: parent.width; elide: Text.ElideMiddle; text: side.state_.target ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: 11 }
+            Text { width: parent.width; elide: Text.ElideMiddle; text: side.state_.target ?? ""; textFormat: Text.PlainText; color: Theme.dim; font.pixelSize: Theme.px(11) }
         }
     }
 }

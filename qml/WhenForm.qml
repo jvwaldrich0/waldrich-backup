@@ -16,7 +16,7 @@ Column {
             spacing: 8
             Repeater {
                 model: [{ hours: 1, name: qsTr("Every hour") }, { hours: 24, name: qsTr("Every day") }, { hours: 168, name: qsTr("Every week") }, { hours: 0, name: qsTr("Only when I ask") }]
-                Chip { required property var modelData; implicitHeight: 32; radius: 16; tint: Theme.accent; glyph: set ? "check" : ""; text: modelData.name; set: form.draft.hours === modelData.hours; onClicked: form.edited({ hours: modelData.hours }) }
+                Chip { required property var modelData; implicitHeight: Theme.px(32); tint: Theme.accent; glyph: set ? "check" : ""; text: modelData.name; set: form.draft.hours === modelData.hours; onClicked: form.edited({ hours: modelData.hours }) }
             }
         }
         Words { text: form.draft.hours ? qsTr("Also with this window closed. It waits for the disk with the backups and for the power cable, and makes up for the time that the computer was off.") : qsTr("Nothing happens by itself, and nobody reminds you.") }
@@ -27,7 +27,7 @@ Column {
         Grid {
             width: parent.width
             visible: form.draft.clean
-            columns: width > 480 ? 4 : 2
+            columns: width > Theme.px(480) ? 4 : 2
             spacing: 8
             Repeater {
                 model: [{ name: "daily", label: qsTr("Days") }, { name: "weekly", label: qsTr("Weeks") }, { name: "monthly", label: qsTr("Months") }, { name: "yearly", label: qsTr("Years") }]
